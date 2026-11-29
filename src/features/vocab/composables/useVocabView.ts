@@ -1,7 +1,17 @@
 import { computed, ref } from 'vue'
 import type { ComputedRef, Ref } from 'vue'
 
-import type { Article, Auxiliary, GrammarCase, Modal, Noun, Verb, VerbTag } from '@/domain/vocab'
+import type {
+  Article,
+  Auxiliary,
+  Expression,
+  GrammarCase,
+  Modal,
+  Noun,
+  Verb,
+  VerbTag,
+  Word
+} from '@/domain/vocab'
 import { compareGerman, foldText } from '@/utils/text'
 
 import { useVocabStore } from '../store/vocabStore'
@@ -18,6 +28,8 @@ export interface VocabView {
   nouns: ComputedRef<Noun[]>
   verbs: ComputedRef<Verb[]>
   modals: ComputedRef<Modal[]>
+  words: ComputedRef<Word[]>
+  expressions: ComputedRef<Expression[]>
   articleCounts: ComputedRef<Record<Article, number>>
   hasActiveFilters: ComputedRef<boolean>
   reset: () => void
@@ -43,7 +55,14 @@ export function useVocabView(): VocabView {
     store.nouns.filter(
       (noun) =>
         (nounCase.value === 'all' || noun.case === nounCase.value) &&
-        matches(needle.value, noun.word, noun.plural ?? '', noun.meaning, noun.example)
+        matches(
+          needle.value,
+          noun.word,
+          noun.plural ?? '',
+          noun.meaning,
+          noun.example,
+          noun.translation ?? ''
+        )
     )
   )
 
@@ -72,7 +91,8 @@ export function useVocabView(): VocabView {
             verb.meaning,
             verb.participle,
             verb.preterite,
-            verb.example
+            verb.example,
+            verb.translation ?? ''
           )
       )
       .sort((a, b) =>
@@ -83,6 +103,20 @@ export function useVocabView(): VocabView {
   const modals = computed(() =>
     store.modals.filter((modal) =>
       matches(needle.value, modal.infinitive, modal.meaning, ...modal.examples)
+    )
+  )
+
+  const words = computed(() =>
+    store.words
+      .filter((entry) =>
+        matches(needle.value, entry.word, entry.meaning, entry.example, entry.translation ?? '')
+      )
+      .sort((a, b) => compareGerman(a.word, b.word))
+  )
+
+  const expressions = computed(() =>
+    store.expressions.filter((entry) =>
+      matches(needle.value, entry.expression, entry.meaning, entry.example, entry.translation)
     )
   )
 
@@ -115,6 +149,8 @@ export function useVocabView(): VocabView {
     nouns,
     verbs,
     modals,
+    words,
+    expressions,
     articleCounts,
     hasActiveFilters,
     reset

@@ -12,7 +12,14 @@ const noun = (overrides: Partial<Noun> = {}): Noun => ({
   ...overrides
 })
 
-const data = (nouns: Noun[]): VocabData => ({ version: 1, nouns, verbs: [], modals: [] })
+const data = (nouns: Noun[]): VocabData => ({
+  version: 1,
+  nouns,
+  verbs: [],
+  modals: [],
+  words: [],
+  expressions: []
+})
 
 describe('mergeVocab', () => {
   it('adds entries that do not exist yet', () => {

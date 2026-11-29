@@ -43,18 +43,26 @@ function pluralLabel(noun: Noun): string {
             <span :class="articleColor[noun.article]">{{ noun.article }}</span>
             {{ noun.word }}
           </p>
-          <CaseChip class="lg:hidden" :value="noun.case" />
+          <CaseChip v-if="noun.case" class="lg:hidden" :value="noun.case" />
         </div>
         <div>
           <span class="field-label">Plural</span>
           <span :class="{ 'text-muted': noun.plural === null }">{{ pluralLabel(noun) }}</span>
         </div>
-        <div class="hidden lg:block"><CaseChip :value="noun.case" /></div>
+        <div class="hidden lg:block">
+          <CaseChip v-if="noun.case" :value="noun.case" />
+          <span v-else class="text-muted">–</span>
+        </div>
         <div>
           <span class="field-label">Meaning</span>
           {{ noun.meaning }}
         </div>
-        <p class="example col-span-2 lg:col-span-1">{{ noun.example }}</p>
+        <div class="col-span-2 lg:col-span-1">
+          <p class="example">{{ noun.example }}</p>
+          <p v-if="noun.translation" class="text-muted mt-0.5 text-sm">
+            {{ noun.translation }}
+          </p>
+        </div>
       </li>
     </ul>
   </div>

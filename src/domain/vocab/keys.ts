@@ -1,4 +1,4 @@
-import type { Modal, Noun, Verb } from './schema.ts'
+import type { Expression, Modal, Noun, Verb, Word } from './schema.ts'
 
 const fold = (value: string): string => value.trim().toLocaleLowerCase('de')
 
@@ -9,3 +9,8 @@ export const nounKey = (noun: Pick<Noun, 'article' | 'word'>): string =>
 export const verbKey = (verb: Pick<Verb, 'infinitive'>): string => fold(verb.infinitive)
 
 export const modalKey = (modal: Pick<Modal, 'infinitive'>): string => fold(modal.infinitive)
+
+export const wordKey = (word: Pick<Word, 'word'>): string => fold(word.word)
+
+export const expressionKey = (expression: Pick<Expression, 'expression'>): string =>
+  fold(expression.expression)

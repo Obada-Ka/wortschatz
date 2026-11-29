@@ -77,6 +77,7 @@ function governs(object: VerbObject): string {
           </div>
         </div>
         <p class="example mt-2">{{ verb.example }}</p>
+        <p v-if="verb.translation" class="text-muted mt-0.5 text-sm">{{ verb.translation }}</p>
       </li>
     </ul>
   </div>
