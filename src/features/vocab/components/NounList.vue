@@ -38,8 +38,10 @@ function pluralLabel(noun: Noun): string {
         class="grid grid-cols-2 gap-x-4 gap-y-2 border-l-4 px-4 py-3 lg:grid-cols-[minmax(16rem,1.4fr)_minmax(10rem,1fr)_4rem_minmax(8rem,1fr)_minmax(14rem,2fr)] lg:items-baseline lg:px-4"
         :class="spine[noun.article]"
       >
-        <div class="col-span-2 flex items-baseline justify-between gap-3 lg:col-span-1 lg:block">
-          <p class="text-xl leading-tight font-semibold">
+        <div
+          class="col-span-2 flex min-w-0 items-baseline justify-between gap-3 lg:col-span-1 lg:block"
+        >
+          <p class="min-w-0 text-lg leading-tight font-semibold wrap-break-word sm:text-xl">
             <span :class="articleColor[noun.article]">{{ noun.article }}</span>
             {{ noun.word }}
           </p>

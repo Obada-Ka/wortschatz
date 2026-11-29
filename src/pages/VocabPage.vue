@@ -101,12 +101,15 @@ const summary = computed(() => {
   <main class="mx-auto max-w-[1100px] px-4 pb-24 sm:px-6">
     <div class="bg-paper/90 sticky top-0 z-10 -mx-4 px-4 pt-2 pb-3 backdrop-blur sm:-mx-6 sm:px-6">
       <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <nav aria-label="Word types" class="border-line flex gap-1 border-b">
+        <nav
+          aria-label="Word types"
+          class="border-line flex w-full gap-1 overflow-x-auto border-b lg:w-auto"
+        >
           <RouterLink
             v-for="item in tabs"
             :key="item.key"
             :to="`/${item.key}`"
-            class="-mb-px border-b-2 px-3 py-2 text-base"
+            class="shrink-0 border-b-2 px-2.5 py-2 text-sm whitespace-nowrap sm:px-3 sm:text-base"
             :class="
               tab === item.key
                 ? 'border-ink font-semibold'
@@ -115,7 +118,7 @@ const summary = computed(() => {
             :aria-current="tab === item.key ? 'page' : undefined"
           >
             {{ item.label }}
-            <span class="text-muted ml-1 text-sm">{{ totals[item.key] }}</span>
+            <span class="text-muted ml-1 text-xs sm:text-sm">{{ totals[item.key] }}</span>
           </RouterLink>
         </nav>
         <div class="min-w-[12rem] flex-1 sm:max-w-xs">

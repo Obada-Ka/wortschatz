@@ -35,7 +35,9 @@ function governs(object: VerbObject): string {
           class="grid grid-cols-2 gap-x-4 gap-y-2 lg:grid-cols-[minmax(10rem,1.1fr)_minmax(7rem,0.9fr)_minmax(9rem,1.2fr)_minmax(8rem,1fr)_minmax(11rem,1.2fr)_minmax(5rem,0.6fr)] lg:items-baseline"
         >
           <div class="col-span-2 lg:col-span-1">
-            <p class="text-xl leading-tight font-semibold">{{ verb.infinitive }}</p>
+            <p class="text-lg leading-tight font-semibold wrap-break-word sm:text-xl">
+              {{ verb.infinitive }}
+            </p>
             <p v-if="verb.tags.length > 0" class="mt-1 flex flex-wrap gap-1">
               <span
                 v-for="tag in verb.tags"

@@ -50,10 +50,10 @@ function toggle(article: Article): void {
         "
         @click="toggle(article)"
       >
-        <span class="block text-4xl leading-none font-bold tracking-tight sm:text-6xl">
+        <span class="block text-3xl leading-none font-bold tracking-tight sm:text-5xl">
           {{ article }}
         </span>
-        <span class="text-ink mt-2 block text-sm">
+        <span class="text-ink mt-1.5 block text-xs sm:mt-2 sm:text-sm">
           {{ counts[article] }} {{ counts[article] === 1 ? 'noun' : 'nouns' }}
         </span>
       </button>
