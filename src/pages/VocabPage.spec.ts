@@ -20,7 +20,7 @@ describe('VocabPage', () => {
   it('redirects the root to the nouns tab and lists every noun', async () => {
     const { wrapper, router } = await mountAt('/')
     expect(router.currentRoute.value.path).toBe('/nouns')
-    expect(wrapper.text()).toContain('Showing 97 of 97 nouns')
+    expect(wrapper.text()).toContain('Showing 347 of 347 nouns')
     wrapper.unmount()
   })
 
@@ -30,8 +30,8 @@ describe('VocabPage', () => {
     const der = buttons.find((button) => button.text().startsWith('der'))
     expect(der).toBeDefined()
     await der?.trigger('click')
-    expect(wrapper.text()).toMatch(/Showing \d+ of 97 nouns/)
-    expect(wrapper.text()).not.toContain('Showing 97 of 97')
+    expect(wrapper.text()).toMatch(/Showing \d+ of 347 nouns/)
+    expect(wrapper.text()).not.toContain('Showing 347 of 347')
     expect(wrapper.text()).toContain('Masculine')
     wrapper.unmount()
   })
@@ -50,16 +50,16 @@ describe('VocabPage', () => {
       .find((button) => button.text() === 'Clear search and filters')
     expect(clear).toBeDefined()
     await clear?.trigger('click')
-    expect(wrapper.text()).toContain('Showing 97 of 97 nouns')
+    expect(wrapper.text()).toContain('Showing 347 of 347 nouns')
     wrapper.unmount()
   })
 
   it('renders verbs and filters them by auxiliary', async () => {
     const { wrapper } = await mountAt('/verbs')
-    expect(wrapper.text()).toContain('Showing 88 of 88 verbs')
+    expect(wrapper.text()).toContain('Showing 212 of 212 verbs')
     const sein = wrapper.findAll('button[aria-pressed]').find((button) => button.text() === 'sein')
     await sein?.trigger('click')
-    expect(wrapper.text()).not.toContain('Showing 88 of 88')
+    expect(wrapper.text()).not.toContain('Showing 212 of 212')
     expect(wrapper.text()).toContain('fliegen')
     wrapper.unmount()
   })
@@ -67,6 +67,30 @@ describe('VocabPage', () => {
   it('renders the modal verb table', async () => {
     const { wrapper } = await mountAt('/modals')
     expect(wrapper.findAll('tbody tr')).toHaveLength(7)
+    wrapper.unmount()
+  })
+
+  it('shows English translations under the examples', async () => {
+    const { wrapper } = await mountAt('/nouns')
+    expect(wrapper.text()).toContain('In autumn I started my studies.')
+    wrapper.unmount()
+  })
+
+  it('lists other words with their translations', async () => {
+    const { wrapper } = await mountAt('/words')
+    expect(wrapper.text()).toContain('Showing 65 of 65 other words')
+    expect(wrapper.text()).toContain('fröhlich')
+    expect(wrapper.text()).toContain('The children are very cheerful today.')
+    wrapper.unmount()
+  })
+
+  it('lists expressions and searches their translations', async () => {
+    const { wrapper } = await mountAt('/expressions')
+    expect(wrapper.text()).toContain('Showing 98 of 98 expressions')
+    expect(wrapper.text()).toContain('Will man …, muss man …')
+
+    await wrapper.get('input[type="search"]').setValue('practise every day')
+    expect(wrapper.text()).toContain('Showing 2 of 98 expressions')
     wrapper.unmount()
   })
 })

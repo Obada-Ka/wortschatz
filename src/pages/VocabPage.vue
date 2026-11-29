@@ -7,19 +7,23 @@ import EmptyState from '@/components/EmptyState.vue'
 import type { Auxiliary, GrammarCase, VerbTag } from '@/domain/vocab'
 import {
   ArticleHero,
+  ExpressionList,
   ModalTable,
   NounList,
   VerbList,
+  WordList,
   useVocabStore,
   useVocabView
 } from '@/features/vocab'
 
-type TabKey = 'nouns' | 'verbs' | 'modals'
+type TabKey = 'nouns' | 'verbs' | 'modals' | 'words' | 'expressions'
 
 const tabs: { key: TabKey; label: string }[] = [
   { key: 'nouns', label: 'Nouns' },
   { key: 'verbs', label: 'Verbs' },
-  { key: 'modals', label: 'Modal verbs' }
+  { key: 'modals', label: 'Modal verbs' },
+  { key: 'words', label: 'Other words' },
+  { key: 'expressions', label: 'Expressions' }
 ]
 
 const caseOptions: { value: GrammarCase | 'all'; label: string }[] = [
@@ -53,6 +57,8 @@ const {
   nouns,
   verbs,
   modals,
+  words,
+  expressions,
   articleCounts,
   hasActiveFilters,
   reset
@@ -64,19 +70,25 @@ onMounted(() => {
 
 const tab = computed<TabKey>(() => {
   const param = route.params.tab
-  return param === 'verbs' || param === 'modals' ? param : 'nouns'
+  return param === 'verbs' || param === 'modals' || param === 'words' || param === 'expressions'
+    ? param
+    : 'nouns'
 })
 
 const totals = computed(() => ({
   nouns: store.nouns.length,
   verbs: store.verbs.length,
-  modals: store.modals.length
+  modals: store.modals.length,
+  words: store.words.length,
+  expressions: store.expressions.length
 }))
 
 const shown = computed(() => ({
   nouns: nouns.value.length,
   verbs: verbs.value.length,
-  modals: modals.value.length
+  modals: modals.value.length,
+  words: words.value.length,
+  expressions: expressions.value.length
 }))
 
 const summary = computed(() => {
@@ -89,12 +101,15 @@ const summary = computed(() => {
   <main class="mx-auto max-w-[1100px] px-4 pb-24 sm:px-6">
     <div class="bg-paper/90 sticky top-0 z-10 -mx-4 px-4 pt-2 pb-3 backdrop-blur sm:-mx-6 sm:px-6">
       <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <nav aria-label="Word types" class="border-line flex gap-1 border-b">
+        <nav
+          aria-label="Word types"
+          class="border-line flex w-full gap-1 overflow-x-auto border-b lg:w-auto"
+        >
           <RouterLink
             v-for="item in tabs"
             :key="item.key"
             :to="`/${item.key}`"
-            class="-mb-px border-b-2 px-3 py-2 text-base"
+            class="shrink-0 border-b-2 px-2.5 py-2 text-sm whitespace-nowrap sm:px-3 sm:text-base"
             :class="
               tab === item.key
                 ? 'border-ink font-semibold'
@@ -103,7 +118,7 @@ const summary = computed(() => {
             :aria-current="tab === item.key ? 'page' : undefined"
           >
             {{ item.label }}
-            <span class="text-muted ml-1 text-sm">{{ totals[item.key] }}</span>
+            <span class="text-muted ml-1 text-xs sm:text-sm">{{ totals[item.key] }}</span>
           </RouterLink>
         </nav>
         <div class="min-w-[12rem] flex-1 sm:max-w-xs">
@@ -171,6 +186,35 @@ const summary = computed(() => {
           v-else
           title="No verbs match"
           hint="Try a different spelling, or clear the filters."
+          :action-label="hasActiveFilters ? 'Clear search and filters' : undefined"
+          @action="reset"
+        />
+      </template>
+
+      <template v-else-if="tab === 'words'">
+        <p v-if="words.length > 0" class="text-muted max-w-prose text-sm">
+          Adjectives, adverbs, conjunctions and short phrases, each with an example and its English
+          translation.
+        </p>
+        <WordList v-if="words.length > 0" :words="words" />
+        <EmptyState
+          v-else
+          title="No words match"
+          hint="Try a different spelling, or clear the search."
+          :action-label="hasActiveFilters ? 'Clear search and filters' : undefined"
+          @action="reset"
+        />
+      </template>
+
+      <template v-else-if="tab === 'expressions'">
+        <p v-if="expressions.length > 0" class="text-muted max-w-prose text-sm">
+          Reusable sentence patterns. Each one has an example and its English translation.
+        </p>
+        <ExpressionList v-if="expressions.length > 0" :expressions="expressions" />
+        <EmptyState
+          v-else
+          title="No expressions match"
+          hint="Try a different spelling, or clear the search."
           :action-label="hasActiveFilters ? 'Clear search and filters' : undefined"
           @action="reset"
         />

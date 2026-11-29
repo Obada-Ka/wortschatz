@@ -7,7 +7,14 @@
  */
 import { readFileSync } from 'node:fs'
 
-import { modalKey, nounKey, verbKey, vocabFileSchema } from '../src/domain/vocab/index.ts'
+import {
+  expressionKey,
+  modalKey,
+  nounKey,
+  verbKey,
+  vocabFileSchema,
+  wordKey
+} from '../src/domain/vocab/index.ts'
 
 const files = process.argv.slice(2)
 if (files.length === 0) files.push('src/data/vocab.seed.json')
@@ -37,11 +44,13 @@ for (const file of files) {
     continue
   }
 
-  const { nouns, verbs, modals } = result.data
+  const { nouns, verbs, modals, words, expressions } = result.data
   const duplicates = [
     ...findDuplicates(nouns.map(nounKey)).map((key) => `noun ${key}`),
     ...findDuplicates(verbs.map(verbKey)).map((key) => `verb ${key}`),
-    ...findDuplicates(modals.map(modalKey)).map((key) => `modal ${key}`)
+    ...findDuplicates(modals.map(modalKey)).map((key) => `modal ${key}`),
+    ...findDuplicates(words.map(wordKey)).map((key) => `word ${key}`),
+    ...findDuplicates(expressions.map(expressionKey)).map((key) => `expression ${key}`)
   ]
 
   if (duplicates.length > 0) {
@@ -50,7 +59,10 @@ for (const file of files) {
     continue
   }
 
-  console.log(`✓ ${file}: ${nouns.length} nouns, ${verbs.length} verbs, ${modals.length} modals`)
+  console.log(
+    `✓ ${file}: ${nouns.length} nouns, ${verbs.length} verbs, ${modals.length} modals, ` +
+      `${words.length} other words, ${expressions.length} expressions`
+  )
 }
 
 process.exit(failed ? 1 : 0)

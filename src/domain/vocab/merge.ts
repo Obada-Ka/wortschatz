@@ -1,4 +1,4 @@
-import { modalKey, nounKey, verbKey } from './keys.ts'
+import { expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys.ts'
 import type { VocabData } from './schema.ts'
 
 /** What to do when an incoming entry has the same key as an existing one but different content. */
@@ -17,6 +17,8 @@ export interface MergeReport {
   nouns: SectionReport
   verbs: SectionReport
   modals: SectionReport
+  words: SectionReport
+  expressions: SectionReport
 }
 
 export interface MergeResult {
@@ -63,9 +65,29 @@ export function mergeVocab(
   const nouns = mergeSection(existing.nouns, incoming.nouns, nounKey, policy)
   const verbs = mergeSection(existing.verbs, incoming.verbs, verbKey, policy)
   const modals = mergeSection(existing.modals, incoming.modals, modalKey, policy)
+  const words = mergeSection(existing.words, incoming.words, wordKey, policy)
+  const expressions = mergeSection(
+    existing.expressions,
+    incoming.expressions,
+    expressionKey,
+    policy
+  )
 
   return {
-    data: { version: 1, nouns: nouns.items, verbs: verbs.items, modals: modals.items },
-    report: { nouns: nouns.report, verbs: verbs.report, modals: modals.report }
+    data: {
+      version: 1,
+      nouns: nouns.items,
+      verbs: verbs.items,
+      modals: modals.items,
+      words: words.items,
+      expressions: expressions.items
+    },
+    report: {
+      nouns: nouns.report,
+      verbs: verbs.report,
+      modals: modals.report,
+      words: words.report,
+      expressions: expressions.report
+    }
   }
 }

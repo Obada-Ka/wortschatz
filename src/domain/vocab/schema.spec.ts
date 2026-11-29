@@ -1,21 +1,25 @@
 import { loadVocab } from '@/lib/loadVocab'
 
-import { modalKey, nounKey, verbKey } from './keys'
-import { nounSchema, verbSchema, vocabFileSchema } from './schema'
+import { expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys'
+import { expressionSchema, nounSchema, verbSchema, vocabFileSchema } from './schema'
 
 describe('seed data', () => {
-  it('is valid and keeps every entry from the original HTML', async () => {
+  it('is valid and has every section', async () => {
     const data = await loadVocab()
-    expect(data.nouns).toHaveLength(97)
-    expect(data.verbs).toHaveLength(88)
+    expect(data.nouns).toHaveLength(347)
+    expect(data.verbs).toHaveLength(212)
     expect(data.modals).toHaveLength(7)
+    expect(data.words).toHaveLength(65)
+    expect(data.expressions).toHaveLength(98)
   })
 
   it('contains no duplicate entries', async () => {
-    const { nouns, verbs, modals } = await loadVocab()
+    const { nouns, verbs, modals, words, expressions } = await loadVocab()
     expect(new Set(nouns.map(nounKey)).size).toBe(nouns.length)
     expect(new Set(verbs.map(verbKey)).size).toBe(verbs.length)
     expect(new Set(modals.map(modalKey)).size).toBe(modals.length)
+    expect(new Set(words.map(wordKey)).size).toBe(words.length)
+    expect(new Set(expressions.map(expressionKey)).size).toBe(expressions.length)
   })
 
   it('converts legacy plural markers', async () => {
@@ -59,6 +63,27 @@ describe('schemas', () => {
     expect(nounSchema.parse(noun).pluralOnly).toBe(false)
   })
 
+  it('accepts a noun without a case and with a translation', () => {
+    const parsed = nounSchema.parse({ ...noun, case: undefined, translation: 'I buy a table.' })
+    expect(parsed.case).toBeUndefined()
+    expect(parsed.translation).toBe('I buy a table.')
+  })
+
+  it('requires a translation for an expression', () => {
+    const expression = {
+      expression: 'Will man …, muss man …',
+      meaning: 'If you want to …, you have to …',
+      example: 'Will man Deutsch lernen, muss man jeden Tag üben.'
+    }
+    expect(expressionSchema.safeParse(expression).success).toBe(false)
+    expect(
+      expressionSchema.safeParse({
+        ...expression,
+        translation: 'If you want to learn German, you have to practise every day.'
+      }).success
+    ).toBe(true)
+  })
+
   it('rejects an unknown article', () => {
     expect(nounSchema.safeParse({ ...noun, article: 'den' }).success).toBe(false)
   })
@@ -86,7 +111,9 @@ describe('schemas', () => {
       version: 1,
       nouns: [],
       verbs: [],
-      modals: []
+      modals: [],
+      words: [],
+      expressions: []
     })
   })
 })
