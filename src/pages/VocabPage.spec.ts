@@ -84,6 +84,17 @@ describe('VocabPage', () => {
     wrapper.unmount()
   })
 
+  it('numbers every entry and restarts the numbers after filtering', async () => {
+    const { wrapper } = await mountAt('/expressions')
+    const items = wrapper.findAll('li')
+    expect(items.at(0)?.text()).toMatch(/^1\./)
+    expect(items.at(97)?.text()).toMatch(/^98\./)
+
+    await wrapper.get('input[type="search"]').setValue('practise every day')
+    expect(wrapper.findAll('li').at(1)?.text()).toMatch(/^2\./)
+    wrapper.unmount()
+  })
+
   it('lists expressions and searches their translations', async () => {
     const { wrapper } = await mountAt('/expressions')
     expect(wrapper.text()).toContain('Showing 98 of 98 expressions')

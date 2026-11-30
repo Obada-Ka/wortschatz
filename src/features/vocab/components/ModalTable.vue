@@ -25,9 +25,13 @@ defineProps<{ modals: readonly Modal[] }>()
           </tr>
         </thead>
         <tbody class="divide-line divide-y">
-          <tr v-for="modal in modals" :key="modalKey(modal)">
+          <tr v-for="(modal, position) in modals" :key="modalKey(modal)">
             <th scope="row" class="px-4 py-3 align-top">
-              <span class="block text-lg font-semibold">{{ modal.infinitive }}</span>
+              <span class="block text-lg font-semibold">
+                <span class="text-muted mr-1.5 text-sm font-normal tabular-nums"
+                  >{{ position + 1 }}.</span
+                >{{ modal.infinitive }}
+              </span>
               <span class="text-muted text-sm font-normal">{{ modal.meaning }}</span>
             </th>
             <td v-for="(form, index) in modal.present" :key="index" class="px-3 py-3 align-top">
