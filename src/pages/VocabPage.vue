@@ -208,7 +208,8 @@ const summary = computed(() => {
 
       <template v-else-if="tab === 'expressions'">
         <p v-if="expressions.length > 0" class="text-muted max-w-prose text-sm">
-          Reusable sentence patterns. Each one has an example and its English translation.
+          Reusable sentence patterns. Each one has an example and its English translation; press
+          play to hear the example spoken in German.
         </p>
         <ExpressionList v-if="expressions.length > 0" :expressions="expressions" />
         <EmptyState
