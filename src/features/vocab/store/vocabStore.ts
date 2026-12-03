@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 
-import type { Expression, Modal, Noun, Verb, Word } from '@/domain/vocab'
+import type { Connector, Expression, Modal, Noun, Verb, Word } from '@/domain/vocab'
 import { loadVocab } from '@/lib/loadVocab'
 
 export type LoadStatus = 'idle' | 'loading' | 'ready' | 'error'
@@ -12,6 +12,7 @@ export const useVocabStore = defineStore('vocab', () => {
   const modals = ref<Modal[]>([])
   const words = ref<Word[]>([])
   const expressions = ref<Expression[]>([])
+  const connectors = ref<Connector[]>([])
   const status = ref<LoadStatus>('idle')
   const error = ref<string | null>(null)
 
@@ -26,6 +27,7 @@ export const useVocabStore = defineStore('vocab', () => {
       modals.value = data.modals
       words.value = data.words
       expressions.value = data.expressions
+      connectors.value = data.connectors
       status.value = 'ready'
     } catch (cause) {
       error.value = cause instanceof Error ? cause.message : 'Unknown error'
@@ -38,5 +40,5 @@ export const useVocabStore = defineStore('vocab', () => {
     await load()
   }
 
-  return { nouns, verbs, modals, words, expressions, status, error, load, retry }
+  return { nouns, verbs, modals, words, expressions, connectors, status, error, load, retry }
 })
