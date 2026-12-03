@@ -1,6 +1,6 @@
 # Wortschatz
 
-A personal German vocabulary site: nouns (with article colours), verbs (Präsens, Präteritum, Perfekt, governed cases), modal verbs, other words (adjectives, adverbs, short phrases) and expressions. Every example comes with an English translation. Built with Vue 3, TypeScript and Vite, hosted on Netlify.
+A personal German vocabulary site: nouns (with article colours), verbs (Präsens, Präteritum, Perfekt, governed cases), modal verbs, other words (adjectives, adverbs, short phrases), expressions, and a grammar section with all connectors (Konnektoren) grouped by where they send the verb. Every example comes with an English translation. Built with Vue 3, TypeScript and Vite, hosted on Netlify.
 
 ## Status
 
@@ -116,7 +116,8 @@ All vocabulary, including files you upload later, uses one schema (`src/domain/v
 ```
 
 - `case` and `translation` are optional on nouns, `translation` is optional on verbs and other words, and required on expressions.
-- Entry identity: nouns by article + word, verbs and modals by infinitive, other words by word, expressions by expression. `mergeVocab` uses it to add new entries, skip identical ones, and flag conflicts (keep existing, or overwrite).
+- In connector examples, `*word*` marks the conjugated verb so the app can highlight it. `group` is `position0`, `position1`, `verbEnd` or `twoPart`; `frontExample` shows a `verbEnd` connector with the subordinate clause first.
+- Entry identity: connectors by connector, nouns by article + word, verbs and modals by infinitive, other words by word, expressions by expression. `mergeVocab` uses it to add new entries, skip identical ones, and flag conflicts (keep existing, or overwrite).
 - Check a file before uploading it: `npm run validate:data -- path/to/file.json`.
 
 ## Deployment (Netlify)

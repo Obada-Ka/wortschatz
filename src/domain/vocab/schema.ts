@@ -73,13 +73,39 @@ export const modalSchema = z.object({
 })
 
 /** The shape of both the site's dataset and any file you upload to extend it. */
+/**
+ * Where a connector sends the verb:
+ * - position0: outside the clause, normal word order (und, aber, denn …)
+ * - position1: takes position 1, the verb follows straight after it (deshalb, trotzdem …)
+ * - verbEnd: starts a subordinate clause, the conjugated verb goes to the end (weil, dass …)
+ * - twoPart: two-part connectors (sowohl … als auch, je … desto …)
+ */
+export const connectorGroupSchema = z.enum(['position0', 'position1', 'verbEnd', 'twoPart'])
+
+/** Example text where *asterisks* mark the conjugated verb; they must come in pairs. */
+const markedText = text.refine((value) => value.split('*').length % 2 === 1, {
+  message: 'Unbalanced * marks'
+})
+
+export const connectorSchema = z.object({
+  connector: text,
+  meaning: text,
+  group: connectorGroupSchema,
+  example: markedText,
+  translation: text,
+  /** verbEnd only: the subordinate clause comes first, so the main clause starts with its verb. */
+  frontExample: markedText.optional(),
+  frontTranslation: text.optional()
+})
+
 export const vocabFileSchema = z.object({
   version: z.literal(1),
   nouns: z.array(nounSchema).default([]),
   verbs: z.array(verbSchema).default([]),
   modals: z.array(modalSchema).default([]),
   words: z.array(wordSchema).default([]),
-  expressions: z.array(expressionSchema).default([])
+  expressions: z.array(expressionSchema).default([]),
+  connectors: z.array(connectorSchema).default([])
 })
 
 export const PERSONS = ['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'] as const
@@ -94,4 +120,6 @@ export type Verb = z.infer<typeof verbSchema>
 export type Modal = z.infer<typeof modalSchema>
 export type Word = z.infer<typeof wordSchema>
 export type Expression = z.infer<typeof expressionSchema>
+export type ConnectorGroup = z.infer<typeof connectorGroupSchema>
+export type Connector = z.infer<typeof connectorSchema>
 export type VocabData = z.infer<typeof vocabFileSchema>

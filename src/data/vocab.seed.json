@@ -8942,5 +8942,413 @@
       "example": "Das Fahrrad verursacht zwei Drittel weniger Kosten als das Auto.",
       "translation": "The bicycle causes two thirds less cost than the car."
     }
+  ],
+  "connectors": [
+    {
+      "connector": "und",
+      "meaning": "and",
+      "group": "position0",
+      "example": "Ich koche, und mein Mann *deckt* den Tisch.",
+      "translation": "I cook and my husband sets the table."
+    },
+    {
+      "connector": "aber",
+      "meaning": "but",
+      "group": "position0",
+      "example": "Das Hotel ist schön, aber es *ist* sehr teuer.",
+      "translation": "The hotel is nice, but it is very expensive."
+    },
+    {
+      "connector": "oder",
+      "meaning": "or",
+      "group": "position0",
+      "example": "Wir fahren mit dem Zug, oder wir *nehmen* das Auto.",
+      "translation": "We go by train, or we take the car."
+    },
+    {
+      "connector": "denn",
+      "meaning": "because, for",
+      "group": "position0",
+      "example": "Ich bleibe zu Hause, denn ich *bin* krank.",
+      "translation": "I am staying at home, because I am ill."
+    },
+    {
+      "connector": "sondern",
+      "meaning": "but rather (after a negation)",
+      "group": "position0",
+      "example": "Ich trinke keinen Kaffee, sondern ich *trinke* Tee.",
+      "translation": "I don't drink coffee; I drink tea instead."
+    },
+    {
+      "connector": "doch",
+      "meaning": "but, yet",
+      "group": "position0",
+      "example": "Ich wollte kommen, doch ich *hatte* keine Zeit.",
+      "translation": "I wanted to come, but I had no time."
+    },
+    {
+      "connector": "deshalb",
+      "meaning": "therefore, that is why",
+      "group": "position1",
+      "example": "Ich bin krank, deshalb *bleibe* ich heute zu Hause.",
+      "translation": "I am ill, so I am staying at home today."
+    },
+    {
+      "connector": "deswegen",
+      "meaning": "that is why",
+      "group": "position1",
+      "example": "Es regnet, deswegen *nehme* ich einen Regenschirm mit.",
+      "translation": "It's raining, that's why I'm taking an umbrella."
+    },
+    {
+      "connector": "darum",
+      "meaning": "that is why",
+      "group": "position1",
+      "example": "Der Bus ist nicht gekommen, darum *bin* ich zu spät gekommen.",
+      "translation": "The bus didn't come, that's why I was late."
+    },
+    {
+      "connector": "daher",
+      "meaning": "therefore, hence",
+      "group": "position1",
+      "example": "Er hat viel geübt, daher *spricht* er gut Deutsch.",
+      "translation": "He practised a lot, therefore he speaks German well."
+    },
+    {
+      "connector": "also",
+      "meaning": "so, therefore",
+      "group": "position1",
+      "example": "Das Geschäft ist geschlossen, also *gehen* wir morgen einkaufen.",
+      "translation": "The shop is closed, so we'll go shopping tomorrow."
+    },
+    {
+      "connector": "folglich",
+      "meaning": "consequently",
+      "group": "position1",
+      "example": "Er hat nicht unterschrieben, folglich *ist* der Antrag ungültig.",
+      "translation": "He didn't sign, consequently the application is invalid."
+    },
+    {
+      "connector": "trotzdem",
+      "meaning": "nevertheless, anyway",
+      "group": "position1",
+      "example": "Es war kalt, trotzdem *sind* wir schwimmen gegangen.",
+      "translation": "It was cold; we went swimming anyway."
+    },
+    {
+      "connector": "dennoch",
+      "meaning": "still, nevertheless",
+      "group": "position1",
+      "example": "Die Prüfung war schwer, dennoch *hat* sie bestanden.",
+      "translation": "The exam was hard; still, she passed."
+    },
+    {
+      "connector": "jedoch",
+      "meaning": "however",
+      "group": "position1",
+      "example": "Das Angebot ist gut, jedoch *ist* es zu teuer für uns.",
+      "translation": "The offer is good; however, it is too expensive for us."
+    },
+    {
+      "connector": "allerdings",
+      "meaning": "however, admittedly",
+      "group": "position1",
+      "example": "Das Restaurant ist gut, allerdings *muss* man lange warten.",
+      "translation": "The restaurant is good; however, you have to wait a long time."
+    },
+    {
+      "connector": "außerdem",
+      "meaning": "besides, in addition",
+      "group": "position1",
+      "example": "Die Wohnung ist hell, außerdem *hat* sie einen Balkon.",
+      "translation": "The flat is bright; besides, it has a balcony."
+    },
+    {
+      "connector": "sonst",
+      "meaning": "otherwise",
+      "group": "position1",
+      "example": "Beeil dich, sonst *verpassen* wir den Zug.",
+      "translation": "Hurry up, otherwise we'll miss the train."
+    },
+    {
+      "connector": "dann",
+      "meaning": "then",
+      "group": "position1",
+      "example": "Ich mache meine Hausaufgaben, dann *gehe* ich ins Kino.",
+      "translation": "I do my homework, then I go to the cinema."
+    },
+    {
+      "connector": "danach",
+      "meaning": "afterwards",
+      "group": "position1",
+      "example": "Wir essen zuerst, danach *spielen* wir Karten.",
+      "translation": "We eat first; afterwards we play cards."
+    },
+    {
+      "connector": "anschließend",
+      "meaning": "afterwards, subsequently",
+      "group": "position1",
+      "example": "Der Kurs endet um zwölf Uhr, anschließend *essen* wir zusammen.",
+      "translation": "The course ends at twelve; afterwards we eat together."
+    },
+    {
+      "connector": "inzwischen",
+      "meaning": "meanwhile",
+      "group": "position1",
+      "example": "Ich koche, inzwischen *deckst* du den Tisch.",
+      "translation": "I'll cook; meanwhile you set the table."
+    },
+    {
+      "connector": "stattdessen",
+      "meaning": "instead",
+      "group": "position1",
+      "example": "Er hat nicht gelernt, stattdessen *hat* er ferngesehen.",
+      "translation": "He didn't study; instead he watched TV."
+    },
+    {
+      "connector": "weil",
+      "meaning": "because",
+      "group": "verbEnd",
+      "example": "Ich bleibe zu Hause, weil ich krank *bin*.",
+      "translation": "I am staying at home because I am ill.",
+      "frontExample": "Weil ich krank *bin*, *bleibe* ich zu Hause.",
+      "frontTranslation": "Because I am ill, I am staying at home."
+    },
+    {
+      "connector": "da",
+      "meaning": "as, since (reason)",
+      "group": "verbEnd",
+      "example": "Wir nehmen den Bus, da es *regnet*.",
+      "translation": "We're taking the bus, as it is raining.",
+      "frontExample": "Da es *regnet*, *nehmen* wir den Bus.",
+      "frontTranslation": "As it is raining, we're taking the bus."
+    },
+    {
+      "connector": "dass",
+      "meaning": "that",
+      "group": "verbEnd",
+      "example": "Ich glaube, dass er morgen *kommt*.",
+      "translation": "I think that he is coming tomorrow.",
+      "frontExample": "Dass er morgen *kommt*, *freut* mich sehr.",
+      "frontTranslation": "That he is coming tomorrow makes me very happy."
+    },
+    {
+      "connector": "ob",
+      "meaning": "whether, if",
+      "group": "verbEnd",
+      "example": "Ich weiß nicht, ob sie heute *arbeitet*.",
+      "translation": "I don't know whether she is working today.",
+      "frontExample": "Ob sie heute *arbeitet*, *weiß* ich nicht.",
+      "frontTranslation": "Whether she is working today, I don't know."
+    },
+    {
+      "connector": "wenn",
+      "meaning": "if, when (present, future, repeated)",
+      "group": "verbEnd",
+      "example": "Ich rufe dich an, wenn ich zu Hause *bin*.",
+      "translation": "I'll call you when I'm at home.",
+      "frontExample": "Wenn ich zu Hause *bin*, *rufe* ich dich an.",
+      "frontTranslation": "When I'm at home, I'll call you."
+    },
+    {
+      "connector": "als",
+      "meaning": "when (a single event in the past)",
+      "group": "verbEnd",
+      "example": "Ich habe in Hamburg gewohnt, als ich ein Kind *war*.",
+      "translation": "I lived in Hamburg when I was a child.",
+      "frontExample": "Als ich ein Kind *war*, *habe* ich in Hamburg gewohnt.",
+      "frontTranslation": "When I was a child, I lived in Hamburg."
+    },
+    {
+      "connector": "obwohl",
+      "meaning": "although",
+      "group": "verbEnd",
+      "example": "Er geht spazieren, obwohl es *regnet*.",
+      "translation": "He goes for a walk although it is raining.",
+      "frontExample": "Obwohl es *regnet*, *geht* er spazieren.",
+      "frontTranslation": "Although it is raining, he goes for a walk."
+    },
+    {
+      "connector": "damit",
+      "meaning": "so that (purpose)",
+      "group": "verbEnd",
+      "example": "Ich spreche langsam, damit alle mich *verstehen*.",
+      "translation": "I speak slowly so that everyone understands me.",
+      "frontExample": "Damit alle mich *verstehen*, *spreche* ich langsam.",
+      "frontTranslation": "So that everyone understands me, I speak slowly."
+    },
+    {
+      "connector": "während",
+      "meaning": "while",
+      "group": "verbEnd",
+      "example": "Er hört Musik, während er *kocht*.",
+      "translation": "He listens to music while he cooks.",
+      "frontExample": "Während er *kocht*, *hört* er Musik.",
+      "frontTranslation": "While he cooks, he listens to music."
+    },
+    {
+      "connector": "bevor",
+      "meaning": "before",
+      "group": "verbEnd",
+      "example": "Ich putze mir die Zähne, bevor ich ins Bett *gehe*.",
+      "translation": "I brush my teeth before I go to bed.",
+      "frontExample": "Bevor ich ins Bett *gehe*, *putze* ich mir die Zähne.",
+      "frontTranslation": "Before I go to bed, I brush my teeth."
+    },
+    {
+      "connector": "nachdem",
+      "meaning": "after",
+      "group": "verbEnd",
+      "example": "Wir sind spazieren gegangen, nachdem wir gegessen *hatten*.",
+      "translation": "We went for a walk after we had eaten.",
+      "frontExample": "Nachdem wir gegessen *hatten*, *sind* wir spazieren gegangen.",
+      "frontTranslation": "After we had eaten, we went for a walk."
+    },
+    {
+      "connector": "seit / seitdem",
+      "meaning": "since (time)",
+      "group": "verbEnd",
+      "example": "Sie wohnt in Berlin, seit sie *studiert*.",
+      "translation": "She has lived in Berlin since she started studying.",
+      "frontExample": "Seit sie *studiert*, *wohnt* sie in Berlin.",
+      "frontTranslation": "Since she started studying, she has lived in Berlin."
+    },
+    {
+      "connector": "bis",
+      "meaning": "until",
+      "group": "verbEnd",
+      "example": "Warte hier, bis ich *zurückkomme*.",
+      "translation": "Wait here until I come back.",
+      "frontExample": "Bis ich *zurückkomme*, *wartest* du hier.",
+      "frontTranslation": "Until I come back, you wait here."
+    },
+    {
+      "connector": "sobald",
+      "meaning": "as soon as",
+      "group": "verbEnd",
+      "example": "Ich schreibe dir, sobald ich *ankomme*.",
+      "translation": "I'll text you as soon as I arrive.",
+      "frontExample": "Sobald ich *ankomme*, *schreibe* ich dir.",
+      "frontTranslation": "As soon as I arrive, I'll text you."
+    },
+    {
+      "connector": "solange",
+      "meaning": "as long as",
+      "group": "verbEnd",
+      "example": "Du darfst bleiben, solange du *willst*.",
+      "translation": "You can stay as long as you want.",
+      "frontExample": "Solange du *willst*, *darfst* du bleiben.",
+      "frontTranslation": "As long as you want, you can stay."
+    },
+    {
+      "connector": "falls",
+      "meaning": "in case, if",
+      "group": "verbEnd",
+      "example": "Nimm einen Schirm mit, falls es *regnet*.",
+      "translation": "Take an umbrella in case it rains.",
+      "frontExample": "Falls es *regnet*, *nimm* einen Schirm mit.",
+      "frontTranslation": "In case it rains, take an umbrella."
+    },
+    {
+      "connector": "indem",
+      "meaning": "by (doing something)",
+      "group": "verbEnd",
+      "example": "Man lernt eine Sprache, indem man viel *spricht*.",
+      "translation": "You learn a language by speaking a lot.",
+      "frontExample": "Indem man viel *spricht*, *lernt* man eine Sprache.",
+      "frontTranslation": "By speaking a lot, you learn a language."
+    },
+    {
+      "connector": "ohne dass",
+      "meaning": "without (someone) doing something",
+      "group": "verbEnd",
+      "example": "Er ist gegangen, ohne dass wir es gemerkt *haben*.",
+      "translation": "He left without us noticing.",
+      "frontExample": "Ohne dass wir es gemerkt *haben*, *ist* er gegangen.",
+      "frontTranslation": "Without us noticing, he left."
+    },
+    {
+      "connector": "sodass / so dass",
+      "meaning": "so that (result); never starts the sentence",
+      "group": "verbEnd",
+      "example": "Es hat stark geschneit, sodass die Schule geschlossen *war*.",
+      "translation": "It snowed heavily, so the school was closed."
+    },
+    {
+      "connector": "als ob",
+      "meaning": "as if",
+      "group": "verbEnd",
+      "example": "Er tut so, als ob er nichts *wüsste*.",
+      "translation": "He acts as if he knew nothing."
+    },
+    {
+      "connector": "um … zu",
+      "meaning": "in order to (same subject; zu + infinitive at the end)",
+      "group": "verbEnd",
+      "example": "Ich lerne Deutsch, um in Deutschland zu *arbeiten*.",
+      "translation": "I am learning German in order to work in Germany.",
+      "frontExample": "Um in Deutschland zu *arbeiten*, *lerne* ich Deutsch.",
+      "frontTranslation": "In order to work in Germany, I am learning German."
+    },
+    {
+      "connector": "ohne … zu",
+      "meaning": "without doing (same subject)",
+      "group": "verbEnd",
+      "example": "Er ist gegangen, ohne sich zu *verabschieden*.",
+      "translation": "He left without saying goodbye.",
+      "frontExample": "Ohne sich zu *verabschieden*, *ist* er gegangen.",
+      "frontTranslation": "Without saying goodbye, he left."
+    },
+    {
+      "connector": "statt … zu",
+      "meaning": "instead of doing (same subject)",
+      "group": "verbEnd",
+      "example": "Er sieht fern, statt für die Prüfung zu *lernen*.",
+      "translation": "He watches TV instead of studying for the exam.",
+      "frontExample": "Statt für die Prüfung zu *lernen*, *sieht* er fern.",
+      "frontTranslation": "Instead of studying for the exam, he watches TV."
+    },
+    {
+      "connector": "sowohl … als auch",
+      "meaning": "both … and",
+      "group": "twoPart",
+      "example": "Sie spricht sowohl Englisch als auch Französisch.",
+      "translation": "She speaks both English and French."
+    },
+    {
+      "connector": "weder … noch",
+      "meaning": "neither … nor",
+      "group": "twoPart",
+      "example": "Ich habe weder Zeit noch Geld.",
+      "translation": "I have neither time nor money."
+    },
+    {
+      "connector": "entweder … oder",
+      "meaning": "either … or",
+      "group": "twoPart",
+      "example": "Entweder *kommst* du mit, oder du *bleibst* hier.",
+      "translation": "Either you come along, or you stay here."
+    },
+    {
+      "connector": "nicht nur … sondern auch",
+      "meaning": "not only … but also",
+      "group": "twoPart",
+      "example": "Er ist nicht nur klug, sondern auch sehr freundlich.",
+      "translation": "He is not only clever but also very friendly."
+    },
+    {
+      "connector": "zwar … aber",
+      "meaning": "admittedly … but; it's true … but",
+      "group": "twoPart",
+      "example": "Die Wohnung ist zwar klein, aber sie *ist* sehr gemütlich.",
+      "translation": "The flat is small, it is true, but it is very cosy."
+    },
+    {
+      "connector": "je … desto",
+      "meaning": "the more … the more",
+      "group": "twoPart",
+      "example": "Je mehr ich *übe*, desto besser *spreche* ich.",
+      "translation": "The more I practise, the better I speak."
+    }
   ]
 }

@@ -8,6 +8,7 @@
 import { readFileSync } from 'node:fs'
 
 import {
+  connectorKey,
   expressionKey,
   modalKey,
   nounKey,
@@ -44,13 +45,14 @@ for (const file of files) {
     continue
   }
 
-  const { nouns, verbs, modals, words, expressions } = result.data
+  const { nouns, verbs, modals, words, expressions, connectors } = result.data
   const duplicates = [
     ...findDuplicates(nouns.map(nounKey)).map((key) => `noun ${key}`),
     ...findDuplicates(verbs.map(verbKey)).map((key) => `verb ${key}`),
     ...findDuplicates(modals.map(modalKey)).map((key) => `modal ${key}`),
     ...findDuplicates(words.map(wordKey)).map((key) => `word ${key}`),
-    ...findDuplicates(expressions.map(expressionKey)).map((key) => `expression ${key}`)
+    ...findDuplicates(expressions.map(expressionKey)).map((key) => `expression ${key}`),
+    ...findDuplicates(connectors.map(connectorKey)).map((key) => `connector ${key}`)
   ]
 
   if (duplicates.length > 0) {
@@ -61,7 +63,8 @@ for (const file of files) {
 
   console.log(
     `✓ ${file}: ${nouns.length} nouns, ${verbs.length} verbs, ${modals.length} modals, ` +
-      `${words.length} other words, ${expressions.length} expressions`
+      `${words.length} other words, ${expressions.length} expressions, ` +
+      `${connectors.length} connectors`
   )
 }
 

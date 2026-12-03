@@ -7,6 +7,7 @@ import EmptyState from '@/components/EmptyState.vue'
 import type { Auxiliary, GrammarCase, VerbTag } from '@/domain/vocab'
 import {
   ArticleHero,
+  ConnectorList,
   ExpressionList,
   ModalTable,
   NounList,
@@ -16,14 +17,16 @@ import {
   useVocabView
 } from '@/features/vocab'
 
-type TabKey = 'nouns' | 'verbs' | 'modals' | 'words' | 'expressions'
+type TabKey = 'nouns' | 'verbs' | 'modals' | 'words' | 'expressions' | 'grammar'
 
-const tabs: { key: TabKey; label: string }[] = [
-  { key: 'nouns', label: 'Nouns' },
-  { key: 'verbs', label: 'Verbs' },
-  { key: 'modals', label: 'Modal verbs' },
-  { key: 'words', label: 'Other words' },
-  { key: 'expressions', label: 'Expressions' }
+/** `unit` names what the tab counts, for "Showing 3 of 52 connectors". */
+const tabs: { key: TabKey; label: string; unit: string }[] = [
+  { key: 'nouns', label: 'Nouns', unit: 'nouns' },
+  { key: 'verbs', label: 'Verbs', unit: 'verbs' },
+  { key: 'modals', label: 'Modal verbs', unit: 'modal verbs' },
+  { key: 'words', label: 'Other words', unit: 'other words' },
+  { key: 'expressions', label: 'Expressions', unit: 'expressions' },
+  { key: 'grammar', label: 'Grammar', unit: 'connectors' }
 ]
 
 const caseOptions: { value: GrammarCase | 'all'; label: string }[] = [
@@ -59,6 +62,7 @@ const {
   modals,
   words,
   expressions,
+  connectors,
   articleCounts,
   hasActiveFilters,
   reset
@@ -70,9 +74,7 @@ onMounted(() => {
 
 const tab = computed<TabKey>(() => {
   const param = route.params.tab
-  return param === 'verbs' || param === 'modals' || param === 'words' || param === 'expressions'
-    ? param
-    : 'nouns'
+  return tabs.find((item) => item.key === param)?.key ?? 'nouns'
 })
 
 const totals = computed(() => ({
@@ -80,7 +82,8 @@ const totals = computed(() => ({
   verbs: store.verbs.length,
   modals: store.modals.length,
   words: store.words.length,
-  expressions: store.expressions.length
+  expressions: store.expressions.length,
+  grammar: store.connectors.length
 }))
 
 const shown = computed(() => ({
@@ -88,12 +91,13 @@ const shown = computed(() => ({
   verbs: verbs.value.length,
   modals: modals.value.length,
   words: words.value.length,
-  expressions: expressions.value.length
+  expressions: expressions.value.length,
+  grammar: connectors.value.length
 }))
 
 const summary = computed(() => {
-  const label = tabs.find((item) => item.key === tab.value)?.label.toLowerCase() ?? ''
-  return `Showing ${shown.value[tab.value]} of ${totals.value[tab.value]} ${label}`
+  const unit = tabs.find((item) => item.key === tab.value)?.unit ?? ''
+  return `Showing ${shown.value[tab.value]} of ${totals.value[tab.value]} ${unit}`
 })
 </script>
 
@@ -214,6 +218,21 @@ const summary = computed(() => {
         <EmptyState
           v-else
           title="No expressions match"
+          hint="Try a different spelling, or clear the search."
+          :action-label="hasActiveFilters ? 'Clear search and filters' : undefined"
+          @action="reset"
+        />
+      </template>
+
+      <template v-else-if="tab === 'grammar'">
+        <p v-if="connectors.length > 0" class="text-muted max-w-prose text-sm">
+          Konnektoren link clauses. Which group a connector belongs to decides where the conjugated
+          verb goes; it is highlighted in every example.
+        </p>
+        <ConnectorList v-if="connectors.length > 0" :connectors="connectors" />
+        <EmptyState
+          v-else
+          title="No connectors match"
           hint="Try a different spelling, or clear the search."
           :action-label="hasActiveFilters ? 'Clear search and filters' : undefined"
           @action="reset"

@@ -93,4 +93,31 @@ describe('VocabPage', () => {
     expect(wrapper.text()).toContain('Showing 2 of 98 expressions')
     wrapper.unmount()
   })
+
+  it('lists connectors by group with both word orders for group 3', async () => {
+    const { wrapper } = await mountAt('/grammar')
+    const text = wrapper.text()
+    expect(text).toContain('Showing 52 of 52 connectors')
+    for (const title of [
+      'Gruppe 1 · Position 0',
+      'Gruppe 2 · Position 1',
+      'Gruppe 3 · Verb am Ende',
+      'Zweiteilige Konnektoren'
+    ]) {
+      expect(text).toContain(title)
+    }
+    expect(text).toContain('Weil ich krank bin, bleibe ich zu Hause.')
+    expect(text).toContain('Because I am ill, I am staying at home.')
+    expect(wrapper.findAll('strong').map((verb) => verb.text())).toContain('bleibe')
+    wrapper.unmount()
+  })
+
+  it('searches connectors by word, meaning and example', async () => {
+    const { wrapper } = await mountAt('/grammar')
+    await wrapper.get('input[type="search"]').setValue('obwohl')
+    expect(wrapper.text()).toContain('Showing 1 of 52 connectors')
+    expect(wrapper.text()).toContain('Obwohl es regnet, geht er spazieren.')
+    expect(wrapper.text()).not.toContain('Gruppe 1 · Position 0')
+    wrapper.unmount()
+  })
 })
