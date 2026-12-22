@@ -120,6 +120,10 @@ All vocabulary, including files you upload later, uses one schema (`src/domain/v
 - Entry identity: connectors by connector, nouns by article + word, verbs and modals by infinitive, other words by word, expressions by expression. `mergeVocab` uses it to add new entries, skip identical ones, and flag conflicts (keep existing, or overwrite).
 - Check a file before uploading it: `npm run validate:data -- path/to/file.json`.
 
+## Architecture decisions
+
+Decisions that shape the app, and why, are recorded as ADRs in [`docs/adr`](docs/adr/README.md).
+
 ## Deployment (Netlify)
 
 1. Push the repo to GitHub and import it in Netlify. `netlify.toml` already sets the build command, publish folder, Node version, SPA redirect and security headers.
