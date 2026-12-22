@@ -1,6 +1,6 @@
 # Wortschatz
 
-A personal German vocabulary site: nouns (with article colours), verbs (Präsens, Präteritum, Perfekt, governed cases), modal verbs, other words (adjectives, adverbs, short phrases), expressions, and a grammar section with all connectors (Konnektoren) grouped by where they send the verb. Every example comes with an English translation. Built with Vue 3, TypeScript and Vite, hosted on Netlify.
+A personal German vocabulary site: nouns (with article colours), verbs (Präsens, Präteritum, Perfekt, governed cases), modal verbs, other words (adjectives, adverbs, short phrases), expressions, and a grammar section with all connectors (Konnektoren) grouped by where they send the verb. Every example comes with an English translation, and expression examples can be played aloud in German (browser speech synthesis). Built with Vue 3, TypeScript and Vite, hosted on Netlify.
 
 ## Status
 
