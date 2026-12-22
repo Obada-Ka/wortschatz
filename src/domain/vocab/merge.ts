@@ -1,4 +1,4 @@
-import { expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys.ts'
+import { connectorKey, expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys.ts'
 import type { VocabData } from './schema.ts'
 
 /** What to do when an incoming entry has the same key as an existing one but different content. */
@@ -19,6 +19,7 @@ export interface MergeReport {
   modals: SectionReport
   words: SectionReport
   expressions: SectionReport
+  connectors: SectionReport
 }
 
 export interface MergeResult {
@@ -72,6 +73,7 @@ export function mergeVocab(
     expressionKey,
     policy
   )
+  const connectors = mergeSection(existing.connectors, incoming.connectors, connectorKey, policy)
 
   return {
     data: {
@@ -80,14 +82,16 @@ export function mergeVocab(
       verbs: verbs.items,
       modals: modals.items,
       words: words.items,
-      expressions: expressions.items
+      expressions: expressions.items,
+      connectors: connectors.items
     },
     report: {
       nouns: nouns.report,
       verbs: verbs.report,
       modals: modals.report,
       words: words.report,
-      expressions: expressions.report
+      expressions: expressions.report,
+      connectors: connectors.report
     }
   }
 }

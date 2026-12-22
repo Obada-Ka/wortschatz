@@ -26,7 +26,7 @@ function governs(object: VerbObject): string {
     </div>
     <ul class="divide-line divide-y">
       <li
-        v-for="verb in verbs"
+        v-for="(verb, index) in verbs"
         :key="verbKey(verb)"
         class="border-l-4 px-4 py-3"
         :class="verb.auxiliary === 'sein' ? 'border-l-sein' : 'border-l-transparent'"
@@ -36,6 +36,9 @@ function governs(object: VerbObject): string {
         >
           <div class="col-span-2 lg:col-span-1">
             <p class="text-lg leading-tight font-semibold wrap-break-word sm:text-xl">
+              <span class="text-muted mr-1.5 text-sm font-normal tabular-nums"
+                >{{ index + 1 }}.</span
+              >
               {{ verb.infinitive }}
             </p>
             <p v-if="verb.tags.length > 0" class="mt-1 flex flex-wrap gap-1">

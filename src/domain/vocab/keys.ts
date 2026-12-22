@@ -1,4 +1,4 @@
-import type { Expression, Modal, Noun, Verb, Word } from './schema.ts'
+import type { Connector, Expression, Modal, Noun, Verb, Word } from './schema.ts'
 
 const fold = (value: string): string => value.trim().toLocaleLowerCase('de')
 
@@ -11,6 +11,9 @@ export const verbKey = (verb: Pick<Verb, 'infinitive'>): string => fold(verb.inf
 export const modalKey = (modal: Pick<Modal, 'infinitive'>): string => fold(modal.infinitive)
 
 export const wordKey = (word: Pick<Word, 'word'>): string => fold(word.word)
+
+export const connectorKey = (connector: Pick<Connector, 'connector'>): string =>
+  fold(connector.connector)
 
 export const expressionKey = (expression: Pick<Expression, 'expression'>): string =>
   fold(expression.expression)

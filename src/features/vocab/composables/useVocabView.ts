@@ -4,6 +4,7 @@ import type { ComputedRef, Ref } from 'vue'
 import type {
   Article,
   Auxiliary,
+  Connector,
   Expression,
   GrammarCase,
   Modal,
@@ -12,7 +13,7 @@ import type {
   VerbTag,
   Word
 } from '@/domain/vocab'
-import { compareGerman, foldText } from '@/utils/text'
+import { compareGerman, foldText, stripMarks } from '@/utils/text'
 
 import { useVocabStore } from '../store/vocabStore'
 
@@ -30,6 +31,7 @@ export interface VocabView {
   modals: ComputedRef<Modal[]>
   words: ComputedRef<Word[]>
   expressions: ComputedRef<Expression[]>
+  connectors: ComputedRef<Connector[]>
   articleCounts: ComputedRef<Record<Article, number>>
   hasActiveFilters: ComputedRef<boolean>
   reset: () => void
@@ -120,6 +122,21 @@ export function useVocabView(): VocabView {
     )
   )
 
+  // Kept in data order: connectors are grouped and ordered from common to rare.
+  const connectors = computed(() =>
+    store.connectors.filter((entry) =>
+      matches(
+        needle.value,
+        entry.connector,
+        entry.meaning,
+        stripMarks(entry.example),
+        entry.translation,
+        stripMarks(entry.frontExample ?? ''),
+        entry.frontTranslation ?? ''
+      )
+    )
+  )
+
   const hasActiveFilters = computed(
     () =>
       query.value !== '' ||
@@ -151,6 +168,7 @@ export function useVocabView(): VocabView {
     modals,
     words,
     expressions,
+    connectors,
     articleCounts,
     hasActiveFilters,
     reset

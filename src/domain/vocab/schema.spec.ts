@@ -1,7 +1,13 @@
 import { loadVocab } from '@/lib/loadVocab'
 
-import { expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys'
-import { expressionSchema, nounSchema, verbSchema, vocabFileSchema } from './schema'
+import { connectorKey, expressionKey, modalKey, nounKey, verbKey, wordKey } from './keys'
+import {
+  connectorSchema,
+  expressionSchema,
+  nounSchema,
+  verbSchema,
+  vocabFileSchema
+} from './schema'
 
 describe('seed data', () => {
   it('is valid and has every section', async () => {
@@ -11,15 +17,17 @@ describe('seed data', () => {
     expect(data.modals).toHaveLength(7)
     expect(data.words).toHaveLength(65)
     expect(data.expressions).toHaveLength(98)
+    expect(data.connectors).toHaveLength(52)
   })
 
   it('contains no duplicate entries', async () => {
-    const { nouns, verbs, modals, words, expressions } = await loadVocab()
+    const { nouns, verbs, modals, words, expressions, connectors } = await loadVocab()
     expect(new Set(nouns.map(nounKey)).size).toBe(nouns.length)
     expect(new Set(verbs.map(verbKey)).size).toBe(verbs.length)
     expect(new Set(modals.map(modalKey)).size).toBe(modals.length)
     expect(new Set(words.map(wordKey)).size).toBe(words.length)
     expect(new Set(expressions.map(expressionKey)).size).toBe(expressions.length)
+    expect(new Set(connectors.map(connectorKey)).size).toBe(connectors.length)
   })
 
   it('converts legacy plural markers', async () => {
@@ -46,6 +54,27 @@ describe('seed data', () => {
     expect(verbs.find((verb) => verb.infinitive === 'kommen')?.takes).toEqual([
       { case: 'Dat', prepositions: ['aus', 'nach'] }
     ])
+  })
+})
+
+describe('connector schema', () => {
+  const weil = {
+    connector: 'weil',
+    meaning: 'because',
+    group: 'verbEnd',
+    example: 'Ich bleibe zu Hause, weil ich krank *bin*.',
+    translation: 'I am staying at home because I am ill.',
+    frontExample: 'Weil ich krank *bin*, *bleibe* ich zu Hause.',
+    frontTranslation: 'Because I am ill, I am staying at home.'
+  }
+
+  it('accepts a connector with both word orders', () => {
+    expect(connectorSchema.safeParse(weil).success).toBe(true)
+  })
+
+  it('rejects an unknown group and unbalanced verb marks', () => {
+    expect(connectorSchema.safeParse({ ...weil, group: 'gruppe4' }).success).toBe(false)
+    expect(connectorSchema.safeParse({ ...weil, example: 'Weil ich *bin, …' }).success).toBe(false)
   })
 })
 
@@ -113,7 +142,8 @@ describe('schemas', () => {
       verbs: [],
       modals: [],
       words: [],
-      expressions: []
+      expressions: [],
+      connectors: []
     })
   })
 })

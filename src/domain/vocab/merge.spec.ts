@@ -18,7 +18,8 @@ const data = (nouns: Noun[]): VocabData => ({
   verbs: [],
   modals: [],
   words: [],
-  expressions: []
+  expressions: [],
+  connectors: []
 })
 
 describe('mergeVocab', () => {

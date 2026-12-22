@@ -1,5 +1,6 @@
 // Public API of the vocab feature. Other layers import from here only.
 export { default as ArticleHero } from './components/ArticleHero.vue'
+export { default as ConnectorList } from './components/ConnectorList.vue'
 export { default as ExpressionList } from './components/ExpressionList.vue'
 export { default as ModalTable } from './components/ModalTable.vue'
 export { default as NounList } from './components/NounList.vue'
