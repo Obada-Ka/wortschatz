@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import ThemeToggle from '@/components/ThemeToggle.vue'
+import { BackupPanel } from '@/features/backup'
 </script>
 
 <template>
@@ -13,4 +14,5 @@ import ThemeToggle from '@/components/ThemeToggle.vue'
     <ThemeToggle />
   </header>
   <RouterView />
+  <BackupPanel />
 </template>
