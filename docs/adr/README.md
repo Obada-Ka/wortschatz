@@ -9,6 +9,7 @@ Short records of the decisions that shape Wortschatz: what we decided, why, and 
 | [0001](0001-test-with-a-private-beta-before-building-a-backend.md)   | Test with a private beta before building a backend                       | Accepted | 2026-12-22 |
 | [0002](0002-keep-all-persistence-behind-one-storage-module.md)       | Keep all saving and loading behind one storage module                    | Accepted | 2026-12-22 |
 | [0003](0003-give-every-entry-a-unique-id-update-time-and-version.md) | Give every saved entry a unique ID and update time, and version the data | Accepted | 2026-12-22 |
+| [0004](0004-use-localstorage-for-the-beta-storage.md)                | Use localStorage for the beta's browser storage                          | Accepted | 2026-12-23 |
 
 ## When to write one
 

@@ -120,6 +120,10 @@ All vocabulary, including files you upload later, uses one schema (`src/domain/v
 - Entry identity: connectors by connector, nouns by article + word, verbs and modals by infinitive, other words by word, expressions by expression. `mergeVocab` uses it to add new entries, skip identical ones, and flag conflicts (keep existing, or overwrite).
 - Check a file before uploading it: `npm run validate:data -- path/to/file.json`.
 
+## Your own data
+
+Words the learner adds are saved in the browser (localStorage), through one storage module in `src/lib/storage` ([ADR 0002](docs/adr/0002-keep-all-persistence-behind-one-storage-module.md), [ADR 0004](docs/adr/0004-use-localstorage-for-the-beta-storage.md)). Every saved record has an `id`, `createdAt` and `updatedAt`, and the data carries a format `version` ([ADR 0003](docs/adr/0003-give-every-entry-a-unique-id-update-time-and-version.md)). The **Your data** panel at the bottom of the page exports a backup file and imports one, merging by id so the newest copy of each word wins.
+
 ## Architecture decisions
 
 Decisions that shape the app, and why, are recorded as ADRs in [`docs/adr`](docs/adr/README.md).
