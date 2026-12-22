@@ -17,11 +17,12 @@ defineProps<{ words: readonly Word[] }>()
     </div>
     <ul class="divide-line divide-y">
       <li
-        v-for="entry in words"
+        v-for="(entry, index) in words"
         :key="wordKey(entry)"
         class="grid gap-x-4 gap-y-2 px-5 py-3 lg:grid-cols-[minmax(12rem,1fr)_minmax(10rem,1fr)_minmax(16rem,2fr)] lg:items-baseline"
       >
         <p class="text-lg leading-tight font-semibold wrap-break-word sm:text-xl">
+          <span class="text-muted mr-1.5 text-sm font-normal tabular-nums">{{ index + 1 }}.</span>
           {{ entry.word }}
         </p>
         <div>
