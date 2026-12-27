@@ -6,7 +6,7 @@ import VocabPage from '@/pages/VocabPage.vue'
 export const routes: RouteRecordRaw[] = [
   { path: '/', redirect: '/nouns' },
   {
-    path: '/:tab(nouns|verbs|modals|words|expressions|grammar)',
+    path: '/:tab(my-words|nouns|verbs|modals|words|expressions|grammar)',
     name: 'vocab',
     component: VocabPage
   },

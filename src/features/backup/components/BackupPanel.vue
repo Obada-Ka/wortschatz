@@ -4,6 +4,8 @@ import { ref } from 'vue'
 
 import { useBackup } from '../composables/useBackup'
 
+const emit = defineEmits<{ imported: [] }>()
+
 const { busy, message, failed, exportBackup, importBackup } = useBackup()
 const fileInput = ref<HTMLInputElement | null>(null)
 
@@ -22,15 +24,13 @@ function onFileChosen(event: Event): void {
   if (file === undefined) return
   void importBackup(file).finally(() => {
     input.value = ''
+    if (!failed.value) emit('imported')
   })
 }
 </script>
 
 <template>
-  <section
-    aria-labelledby="backup-title"
-    class="border-line mx-auto mt-12 max-w-[1100px] border-t px-4 py-6 sm:px-6"
-  >
+  <section aria-labelledby="backup-title" class="border-line mt-8 border-t pt-6">
     <h2 id="backup-title" class="text-base font-semibold">Your data</h2>
     <p class="text-muted mt-1 max-w-prose text-sm">
       Words you add are saved in this browser only. Export a backup now and then, and import it on

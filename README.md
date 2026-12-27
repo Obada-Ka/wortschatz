@@ -122,7 +122,7 @@ All vocabulary, including files you upload later, uses one schema (`src/domain/v
 
 ## Your own data
 
-Words the learner adds are saved in the browser (localStorage), through one storage module in `src/lib/storage` ([ADR 0002](docs/adr/0002-keep-all-persistence-behind-one-storage-module.md), [ADR 0004](docs/adr/0004-use-localstorage-for-the-beta-storage.md)). Every saved record has an `id`, `createdAt` and `updatedAt`, and the data carries a format `version` ([ADR 0003](docs/adr/0003-give-every-entry-a-unique-id-update-time-and-version.md)). The **Your data** panel at the bottom of the page exports a backup file and imports one, merging by id so the newest copy of each word wins.
+The **My words** tab is the learner's own list: they add a word (for nouns, guessing der, die or das first), the built-in vocabulary suggests and prefills the rest, and they can edit or delete it later. Words the learner adds are saved in the browser (localStorage), through one storage module in `src/lib/storage` ([ADR 0002](docs/adr/0002-keep-all-persistence-behind-one-storage-module.md), [ADR 0004](docs/adr/0004-use-localstorage-for-the-beta-storage.md)). Every saved record has an `id`, `createdAt` and `updatedAt`, and the data carries a format `version` ([ADR 0003](docs/adr/0003-give-every-entry-a-unique-id-update-time-and-version.md)). The **Your data** panel in that tab exports a backup file and imports one, merging by id so the newest copy of each word wins.
 
 ## Architecture decisions
 
