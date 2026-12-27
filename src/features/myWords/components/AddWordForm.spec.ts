@@ -50,6 +50,13 @@ type InputWrapper = Omit<DOMWrapper<HTMLInputElement>, 'exists'>
 const field = (wrapper: VueWrapper, key: string): InputWrapper =>
   wrapper.get<HTMLInputElement>(`input[id$="-${key}"]`)
 
+const mounted: VueWrapper[] = []
+afterEach(() => {
+  mounted.splice(0).forEach((wrapper) => {
+    wrapper.unmount()
+  })
+})
+
 type SaveMock = Mock<(entry: UserEntry, id?: string) => Promise<void>>
 
 function mountForm(
@@ -57,7 +64,12 @@ function mountForm(
   initial?: UserWord
 ): { wrapper: VueWrapper; save: SaveMock } {
   const save: SaveMock = vi.fn(() => Promise.resolve())
-  const wrapper = mount(AddWordForm, { props: { dictionary, existing, save, initial } })
+  // Attached to the document: jsdom only submits a connected form when its submit button is clicked.
+  const wrapper = mount(AddWordForm, {
+    props: { dictionary, existing, save, initial },
+    attachTo: document.body
+  })
+  mounted.push(wrapper)
   return { wrapper, save }
 }
 
