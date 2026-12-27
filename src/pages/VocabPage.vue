@@ -1,10 +1,14 @@
 <script setup lang="ts">
-import { computed, onMounted } from 'vue'
+import { computed, nextTick, onMounted, ref } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
 
 import BaseChoice from '@/components/BaseChoice.vue'
 import EmptyState from '@/components/EmptyState.vue'
+import type { UserEntry, UserWord } from '@/domain/userData'
 import type { Auxiliary, GrammarCase, VerbTag } from '@/domain/vocab'
+import { BackupPanel } from '@/features/backup'
+import { AddWordForm, MyWordsList, filterMyWords, useMyWordsStore } from '@/features/myWords'
+import type { Dictionary } from '@/features/myWords'
 import {
   ArticleHero,
   ConnectorList,
@@ -17,10 +21,11 @@ import {
   useVocabView
 } from '@/features/vocab'
 
-type TabKey = 'nouns' | 'verbs' | 'modals' | 'words' | 'expressions' | 'grammar'
+type TabKey = 'my-words' | 'nouns' | 'verbs' | 'modals' | 'words' | 'expressions' | 'grammar'
 
 /** `unit` names what the tab counts, for "Showing 3 of 52 connectors". */
 const tabs: { key: TabKey; label: string; unit: string }[] = [
+  { key: 'my-words', label: 'My words', unit: 'words you added' },
   { key: 'nouns', label: 'Nouns', unit: 'nouns' },
   { key: 'verbs', label: 'Verbs', unit: 'verbs' },
   { key: 'modals', label: 'Modal verbs', unit: 'modal verbs' },
@@ -68,9 +73,48 @@ const {
   reset
 } = useVocabView()
 
+const myWords = useMyWordsStore()
+/** The learner's word being edited, or null while the form adds new words. */
+const editing = ref<UserWord | null>(null)
+
 onMounted(() => {
   void store.load()
+  void myWords.load()
 })
+
+/** The built-in vocabulary, offered as suggestions when the learner adds a word. */
+const dictionary = computed<Dictionary>(() => ({
+  nouns: store.nouns,
+  verbs: store.verbs,
+  words: store.words,
+  expressions: store.expressions
+}))
+
+const mine = computed(() => filterMyWords(myWords.words, query.value))
+
+async function saveWord(entry: UserEntry, id?: string): Promise<void> {
+  await myWords.save(entry, id)
+  editing.value = null
+}
+
+function startEdit(word: UserWord): void {
+  editing.value = word
+  void nextTick(() => {
+    // Optional call: not every environment implements scrollIntoView (e.g. the test DOM).
+    document
+      .getElementById('my-words-form')
+      ?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
+  })
+}
+
+function removeWord(id: string): void {
+  if (editing.value?.id === id) editing.value = null
+  void myWords.remove(id)
+}
+
+function onImported(): void {
+  void myWords.reload()
+}
 
 const tab = computed<TabKey>(() => {
   const param = route.params.tab
@@ -78,6 +122,7 @@ const tab = computed<TabKey>(() => {
 })
 
 const totals = computed(() => ({
+  'my-words': myWords.words.length,
   nouns: store.nouns.length,
   verbs: store.verbs.length,
   modals: store.modals.length,
@@ -87,6 +132,7 @@ const totals = computed(() => ({
 }))
 
 const shown = computed(() => ({
+  'my-words': mine.value.length,
   nouns: nouns.value.length,
   verbs: verbs.value.length,
   modals: modals.value.length,
@@ -168,7 +214,37 @@ const summary = computed(() => {
 
       <p class="text-muted text-sm" aria-live="polite">{{ summary }}</p>
 
-      <template v-if="tab === 'nouns'">
+      <template v-if="tab === 'my-words'">
+        <p class="text-muted max-w-prose text-sm">
+          Your own list: words you met in class, at work or in a book. For nouns, guess der, die or
+          das first. Everything is saved in this browser.
+        </p>
+        <div id="my-words-form" class="scroll-mt-4">
+          <AddWordForm
+            :dictionary="dictionary"
+            :existing="myWords.words"
+            :save="saveWord"
+            :initial="editing ?? undefined"
+            @cancel="editing = null"
+          />
+        </div>
+        <MyWordsList v-if="mine.length > 0" :words="mine" @edit="startEdit" @remove="removeWord" />
+        <EmptyState
+          v-else-if="myWords.words.length === 0"
+          title="No words yet"
+          hint="Add the first word you met today."
+        />
+        <EmptyState
+          v-else
+          title="No words match"
+          hint="Try a different spelling, or clear the search."
+          action-label="Clear search"
+          @action="reset"
+        />
+        <BackupPanel @imported="onImported" />
+      </template>
+
+      <template v-else-if="tab === 'nouns'">
         <NounList v-if="nouns.length > 0" :nouns="nouns" />
         <EmptyState
           v-else

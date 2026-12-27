@@ -3,6 +3,7 @@ import { createPinia, setActivePinia } from 'pinia'
 import { createMemoryHistory, createRouter } from 'vue-router'
 
 import App from '@/App.vue'
+import { USER_DATA_KEY } from '@/lib/storage'
 import { routes } from '@/router'
 
 async function mountAt(path: string) {
@@ -129,6 +130,26 @@ describe('VocabPage', () => {
     expect(wrapper.text()).toContain('Showing 1 of 52 connectors')
     expect(wrapper.text()).toContain('Obwohl es regnet, geht er spazieren.')
     expect(wrapper.text()).not.toContain('Gruppe 1 · Position 0')
+    wrapper.unmount()
+  })
+  it('adds a word to My words after guessing its article', async () => {
+    localStorage.removeItem(USER_DATA_KEY)
+    const { wrapper } = await mountAt('/my-words')
+    expect(wrapper.text()).toContain('No words yet')
+    expect(wrapper.text()).toContain('Your data')
+
+    await wrapper.get('input[id$="-headword"]').setValue('Rechnung')
+    await wrapper.get('form').trigger('submit')
+    await wrapper
+      .findAll('button')
+      .find((button) => button.text() === 'die')
+      ?.trigger('click')
+    await wrapper.get('form').trigger('submit')
+    await wrapper.get('form').trigger('submit')
+
+    await vi.waitFor(() => expect(wrapper.text()).toContain('Showing 1 of 1 words you added'))
+    expect(wrapper.text()).toContain('Saved: die Rechnung.')
+    expect(wrapper.text()).toContain('Plural: Rechnungen')
     wrapper.unmount()
   })
 })
