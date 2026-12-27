@@ -3383,6 +3383,1246 @@
       "meaning": "tonne (1,000 kg); also: bin",
       "example": "Das Schiff transportiert 500 Tonnen Fracht.",
       "translation": "The ship transports 500 tonnes of cargo."
+    },
+    {
+      "article": "die",
+      "word": "Palme",
+      "plural": "Palmen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "palm tree",
+      "example": "Ich sehe eine Palme am See.",
+      "translation": "I see a palm tree by the lake."
+    },
+    {
+      "article": "der",
+      "word": "Bodensee",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "Lake Constance",
+      "example": "Am Bodensee gibt es Palmen.",
+      "translation": "There are palm trees at Lake Constance."
+    },
+    {
+      "article": "die",
+      "word": "Ananas",
+      "plural": "Ananas / Ananasse",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "pineapple",
+      "example": "Ich kaufe eine Ananas.",
+      "translation": "I buy a pineapple."
+    },
+    {
+      "article": "die",
+      "word": "Ahnung",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "idea, clue",
+      "example": "Ich habe keine Ahnung.",
+      "translation": "I have no idea."
+    },
+    {
+      "article": "das",
+      "word": "Obst",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "fruit",
+      "example": "Ich kaufe frisches Obst auf dem Markt.",
+      "translation": "I buy fresh fruit at the market."
+    },
+    {
+      "article": "der",
+      "word": "Apfel",
+      "plural": "Äpfel",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "apple",
+      "example": "Ich esse jeden Tag einen Apfel.",
+      "translation": "I eat an apple every day."
+    },
+    {
+      "article": "die",
+      "word": "Birne",
+      "plural": "Birnen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "pear",
+      "example": "Ich esse gern eine Birne.",
+      "translation": "I like eating a pear."
+    },
+    {
+      "article": "die",
+      "word": "Panne",
+      "plural": "Pannen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "breakdown",
+      "example": "Wir hatten eine Panne.",
+      "translation": "We had a breakdown."
+    },
+    {
+      "article": "die",
+      "word": "Hilfe",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "help",
+      "example": "Danke für die Hilfe.",
+      "translation": "Thanks for the help."
+    },
+    {
+      "article": "die",
+      "word": "Weltreise",
+      "plural": "Weltreisen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "trip around the world",
+      "example": "Ich möchte eine Weltreise machen.",
+      "translation": "I would like to make a trip around the world."
+    },
+    {
+      "article": "das",
+      "word": "Sprachgenie",
+      "plural": "Sprachgenies",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "language genius",
+      "example": "Ich kenne ein richtiges Sprachgenie.",
+      "translation": "I know a real language genius."
+    },
+    {
+      "article": "der",
+      "word": "Marathon",
+      "plural": "Marathons",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "marathon",
+      "example": "Ich laufe den Marathon mit.",
+      "translation": "I'm running in the marathon."
+    },
+    {
+      "article": "der",
+      "word": "Tanzkurs",
+      "plural": "Tanzkurse",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "dance course",
+      "example": "Ich mache einen Tanzkurs.",
+      "translation": "I'm taking a dance course."
+    },
+    {
+      "article": "das",
+      "word": "Portemonnaie",
+      "plural": "Portemonnaies",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "wallet, purse",
+      "example": "Ich habe mein Portemonnaie vergessen.",
+      "translation": "I forgot my wallet."
+    },
+    {
+      "article": "der",
+      "word": "Inder",
+      "plural": "Inder",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "Indian restaurant (colloquial); Indian man",
+      "example": "Wir gehen heute zum Inder.",
+      "translation": "We're going to the Indian restaurant today."
+    },
+    {
+      "article": "die",
+      "word": "Laune",
+      "plural": "Launen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "mood",
+      "example": "Alle Leute haben schlechte Laune.",
+      "translation": "Everyone is in a bad mood."
+    },
+    {
+      "article": "die",
+      "word": "Ruhe",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "peace and quiet",
+      "example": "Ich brauche viel Ruhe.",
+      "translation": "I need a lot of peace and quiet."
+    },
+    {
+      "article": "das",
+      "word": "Handy",
+      "plural": "Handys",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "mobile phone",
+      "example": "Ich kaufe ein neues Handy.",
+      "translation": "I'm buying a new mobile phone."
+    },
+    {
+      "article": "die",
+      "word": "SMS",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "text message",
+      "example": "Ich bekomme keine SMS von meinen Freunden.",
+      "translation": "I get no text messages from my friends."
+    },
+    {
+      "article": "der",
+      "word": "Ratschlag",
+      "plural": "Ratschläge",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "piece of advice",
+      "example": "Ich gebe dir einen Ratschlag.",
+      "translation": "I'll give you a piece of advice."
+    },
+    {
+      "article": "der",
+      "word": "Vorschlag",
+      "plural": "Vorschläge",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "suggestion",
+      "example": "Ich mache einen Vorschlag.",
+      "translation": "I make a suggestion."
+    },
+    {
+      "article": "die",
+      "word": "Höflichkeit",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "politeness",
+      "example": "Aus Höflichkeit sagt er nichts.",
+      "translation": "Out of politeness he says nothing."
+    },
+    {
+      "article": "der",
+      "word": "Wunsch",
+      "plural": "Wünsche",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "wish",
+      "example": "Ich habe einen Wunsch.",
+      "translation": "I have a wish."
+    },
+    {
+      "article": "die",
+      "word": "Bedingung",
+      "plural": "Bedingungen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "condition",
+      "example": "Unter dieser Bedingung komme ich mit.",
+      "translation": "I'll come along under this condition."
+    },
+    {
+      "article": "die",
+      "word": "Jacke",
+      "plural": "Jacken",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "jacket",
+      "example": "Zieh bitte eine Jacke an.",
+      "translation": "Please put on a jacket."
+    },
+    {
+      "article": "die",
+      "word": "Regenjacke",
+      "plural": "Regenjacken",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "rain jacket",
+      "example": "Ich brauche eine Regenjacke.",
+      "translation": "I need a rain jacket."
+    },
+    {
+      "article": "der",
+      "word": "Gummistiefel",
+      "plural": "Gummistiefel",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "rubber boot, wellington",
+      "example": "Ich trage Gummistiefel.",
+      "translation": "I'm wearing rubber boots."
+    },
+    {
+      "article": "die",
+      "word": "Fahrradtour",
+      "plural": "Fahrradtouren",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "bike tour",
+      "example": "Wir machen heute eine Fahrradtour.",
+      "translation": "We're going on a bike tour today."
+    },
+    {
+      "article": "die",
+      "word": "Pflege",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "care, nursing",
+      "example": "Mein Großvater braucht Pflege.",
+      "translation": "My grandfather needs care."
+    },
+    {
+      "article": "der",
+      "word": "Großvater",
+      "plural": "Großväter",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "grandfather",
+      "example": "Ich helfe meinem Großvater.",
+      "translation": "I help my grandfather."
+    },
+    {
+      "article": "die",
+      "word": "Spätzle",
+      "plural": null,
+      "pluralOnly": true,
+      "case": "Akk",
+      "meaning": "spaetzle (soft egg noodles)",
+      "example": "In Baden isst man oft Spätzle.",
+      "translation": "In Baden people often eat spaetzle."
+    },
+    {
+      "article": "der",
+      "word": "Knödel",
+      "plural": "Knödel",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "dumpling",
+      "example": "Ich esse gern Knödel.",
+      "translation": "I like eating dumplings."
+    },
+    {
+      "article": "die",
+      "word": "Sachertorte",
+      "plural": "Sachertorten",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "Sachertorte (Viennese chocolate cake)",
+      "example": "In Wien kann man Sachertorte probieren.",
+      "translation": "In Vienna you can try Sachertorte."
+    },
+    {
+      "article": "das",
+      "word": "Rindfleisch",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "beef",
+      "example": "In Argentinien isst man viel Rindfleisch.",
+      "translation": "In Argentina people eat a lot of beef."
+    },
+    {
+      "article": "der",
+      "word": "Apfelwein",
+      "plural": "Apfelweine",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "cider (apple wine)",
+      "example": "In Hessen trinkt man Apfelwein.",
+      "translation": "In Hesse people drink cider."
+    },
+    {
+      "article": "der",
+      "word": "Apfelsaft",
+      "plural": "Apfelsäfte",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "apple juice",
+      "example": "Ich trinke gern Apfelsaft.",
+      "translation": "I like drinking apple juice."
+    },
+    {
+      "article": "der",
+      "word": "Wein",
+      "plural": "Weine",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "wine",
+      "example": "In der Pfalz trinkt man viel Wein.",
+      "translation": "In the Palatinate people drink a lot of wine."
+    },
+    {
+      "article": "die",
+      "word": "Kleinanzeige",
+      "plural": "Kleinanzeigen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "classified ad",
+      "example": "Ich lese die Kleinanzeigen.",
+      "translation": "I read the classified ads."
+    },
+    {
+      "article": "der",
+      "word": "Konditor",
+      "plural": "Konditoren",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "pastry chef, confectioner",
+      "example": "Ich kaufe den Kuchen beim Konditor.",
+      "translation": "I buy the cake at the pastry shop."
+    },
+    {
+      "article": "die",
+      "word": "Praline",
+      "plural": "Pralinen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "praline, chocolate",
+      "example": "Ich kaufe hausgemachte Pralinen.",
+      "translation": "I buy homemade pralines."
+    },
+    {
+      "article": "die",
+      "word": "Torte",
+      "plural": "Torten",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "cream cake, gateau",
+      "example": "Ich bestelle eine Torte.",
+      "translation": "I order a gateau."
+    },
+    {
+      "article": "der",
+      "word": "Mittagstisch",
+      "plural": "Mittagstische",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "lunch menu",
+      "example": "Das Café bietet einen kleinen Mittagstisch an.",
+      "translation": "The café offers a small lunch menu."
+    },
+    {
+      "article": "die",
+      "word": "Tasche",
+      "plural": "Taschen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "bag",
+      "example": "Ich packe die Taschen ins Auto.",
+      "translation": "I pack the bags into the car."
+    },
+    {
+      "article": "das",
+      "word": "Computerspiel",
+      "plural": "Computerspiele",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "computer game",
+      "example": "Ich spiele weniger Computerspiele.",
+      "translation": "I play fewer computer games."
+    },
+    {
+      "article": "die",
+      "word": "Angst",
+      "plural": "Ängste",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "fear, anxiety",
+      "example": "Ich habe Angst vor der Prüfung.",
+      "translation": "I'm afraid of the exam."
+    },
+    {
+      "article": "der",
+      "word": "Schuh",
+      "plural": "Schuhe",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "shoe",
+      "example": "Ich kaufe weniger Schuhe.",
+      "translation": "I buy fewer shoes."
+    },
+    {
+      "article": "das",
+      "word": "Geld",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "money",
+      "example": "Ich habe kein Geld.",
+      "translation": "I have no money."
+    },
+    {
+      "article": "die",
+      "word": "Lust",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "desire, feeling like (doing something)",
+      "example": "Ich habe keine Lust dazu.",
+      "translation": "I don't feel like it."
+    },
+    {
+      "article": "der",
+      "word": "Patient",
+      "plural": "Patienten",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "patient",
+      "example": "Der Arzt untersucht den Patienten.",
+      "translation": "The doctor examines the patient."
+    },
+    {
+      "article": "der",
+      "word": "Brief",
+      "plural": "Briefe",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "letter",
+      "example": "Ich schreibe einen Brief.",
+      "translation": "I'm writing a letter."
+    },
+    {
+      "article": "die",
+      "word": "E-Mail",
+      "plural": "E-Mails",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "email",
+      "example": "Ich schreibe dir eine E-Mail.",
+      "translation": "I'll write you an email."
+    },
+    {
+      "article": "die",
+      "word": "Party",
+      "plural": "Partys",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "party",
+      "example": "Ich plane eine Party.",
+      "translation": "I'm planning a party."
+    },
+    {
+      "article": "die",
+      "word": "Chance",
+      "plural": "Chancen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "chance, opportunity",
+      "example": "Ich nutze die Chance.",
+      "translation": "I take the opportunity."
+    },
+    {
+      "article": "die",
+      "word": "Unterstützung",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "support",
+      "example": "Ich brauche finanzielle Unterstützung.",
+      "translation": "I need financial support."
+    },
+    {
+      "article": "der",
+      "word": "Flug",
+      "plural": "Flüge",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "flight",
+      "example": "Ich buche den Flug.",
+      "translation": "I book the flight."
+    },
+    {
+      "article": "die",
+      "word": "Sprachschule",
+      "plural": "Sprachschulen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "language school",
+      "example": "Ich arbeite in einer Sprachschule.",
+      "translation": "I work in a language school."
+    },
+    {
+      "article": "der",
+      "word": "Sprachlehrer",
+      "plural": "Sprachlehrer",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "language teacher",
+      "example": "Die Schule sucht einen Sprachlehrer.",
+      "translation": "The school is looking for a language teacher."
+    },
+    {
+      "article": "der",
+      "word": "Mensch",
+      "plural": "Menschen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "human being, person",
+      "example": "Ich sehe viele Menschen auf der Straße.",
+      "translation": "I see many people in the street."
+    },
+    {
+      "article": "das",
+      "word": "Auge",
+      "plural": "Augen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "eye",
+      "example": "Er macht die Augen zu.",
+      "translation": "He closes his eyes."
+    },
+    {
+      "article": "die",
+      "word": "Fotografin",
+      "plural": "Fotografinnen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "photographer (female)",
+      "example": "Ich kenne eine Fotografin aus Neuseeland.",
+      "translation": "I know a photographer from New Zealand."
+    },
+    {
+      "article": "der",
+      "word": "Garten",
+      "plural": "Gärten",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "garden",
+      "example": "Wir sitzen im Garten.",
+      "translation": "We are sitting in the garden."
+    },
+    {
+      "article": "das",
+      "word": "Menschenkind",
+      "plural": "Menschenkinder",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "human child (poetic)",
+      "example": "Das Buch zeigt Bilder von Menschenkindern.",
+      "translation": "The book shows pictures of human children."
+    },
+    {
+      "article": "das",
+      "word": "Baby",
+      "plural": "Babys",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "baby",
+      "example": "Sie fotografiert ein Baby.",
+      "translation": "She photographs a baby."
+    },
+    {
+      "article": "die",
+      "word": "Blume",
+      "plural": "Blumen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "flower",
+      "example": "Ich kaufe Blumen für meine Mutter.",
+      "translation": "I buy flowers for my mother."
+    },
+    {
+      "article": "das",
+      "word": "Blatt",
+      "plural": "Blätter",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "leaf; sheet of paper",
+      "example": "Ich sehe ein grünes Blatt.",
+      "translation": "I see a green leaf."
+    },
+    {
+      "article": "die",
+      "word": "Beere",
+      "plural": "Beeren",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "berry",
+      "example": "Ich esse gern Beeren.",
+      "translation": "I like eating berries."
+    },
+    {
+      "article": "die",
+      "word": "Morchel",
+      "plural": "Morcheln",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "morel (mushroom)",
+      "example": "Er sammelt Morcheln im Wald.",
+      "translation": "He collects morels in the forest."
+    },
+    {
+      "article": "die",
+      "word": "Melone",
+      "plural": "Melonen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "melon",
+      "example": "Ich kaufe eine Melone.",
+      "translation": "I buy a melon."
+    },
+    {
+      "article": "der",
+      "word": "Marienkäfer",
+      "plural": "Marienkäfer",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "ladybird",
+      "example": "Ich sehe einen Marienkäfer auf dem Blatt.",
+      "translation": "I see a ladybird on the leaf."
+    },
+    {
+      "article": "die",
+      "word": "Tulpe",
+      "plural": "Tulpen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "tulip",
+      "example": "Er schenkt mir Tulpen.",
+      "translation": "He gives me tulips."
+    },
+    {
+      "article": "der",
+      "word": "Schmetterling",
+      "plural": "Schmetterlinge",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "butterfly",
+      "example": "Ich sehe einen Schmetterling im Garten.",
+      "translation": "I see a butterfly in the garden."
+    },
+    {
+      "article": "der",
+      "word": "Bildband",
+      "plural": "Bildbände",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "illustrated book, photo book",
+      "example": "Ich schenke ihr einen Bildband.",
+      "translation": "I give her a photo book."
+    },
+    {
+      "article": "der",
+      "word": "Text",
+      "plural": "Texte",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "text",
+      "example": "Ich lese den Text noch einmal.",
+      "translation": "I read the text once more."
+    },
+    {
+      "article": "der",
+      "word": "Schriftsteller",
+      "plural": "Schriftsteller",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "writer, author",
+      "example": "Ich kenne einen Schriftsteller aus Berlin.",
+      "translation": "I know a writer from Berlin."
+    },
+    {
+      "article": "das",
+      "word": "Gedicht",
+      "plural": "Gedichte",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "poem",
+      "example": "Sie schreibt Gedichte.",
+      "translation": "She writes poems."
+    },
+    {
+      "article": "die",
+      "word": "Erzählung",
+      "plural": "Erzählungen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "short story, narrative",
+      "example": "Ich lese eine kurze Erzählung.",
+      "translation": "I'm reading a short story."
+    },
+    {
+      "article": "der",
+      "word": "Computer",
+      "plural": "Computer",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "computer",
+      "example": "Ich schreibe den Text am Computer.",
+      "translation": "I write the text on the computer."
+    },
+    {
+      "article": "der",
+      "word": "Sechstklässler",
+      "plural": "Sechstklässler",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "sixth-grader",
+      "example": "Ich kenne einen Sechstklässler, der Gedichte schreibt.",
+      "translation": "I know a sixth-grader who writes poems."
+    },
+    {
+      "article": "der",
+      "word": "Vers",
+      "plural": "Verse",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "verse",
+      "example": "Er schreibt die ersten Verse.",
+      "translation": "He writes the first verses."
+    },
+    {
+      "article": "die",
+      "word": "Autorenlesung",
+      "plural": "Autorenlesungen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "author reading",
+      "example": "Wir besuchen eine Autorenlesung.",
+      "translation": "We attend an author reading."
+    },
+    {
+      "article": "der",
+      "word": "Fußball",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "football, soccer",
+      "example": "Ich spiele gern Fußball.",
+      "translation": "I like playing football."
+    },
+    {
+      "article": "die",
+      "word": "Fantasie",
+      "plural": "Fantasien",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "imagination",
+      "example": "Kinder haben viel Fantasie.",
+      "translation": "Children have a lot of imagination."
+    },
+    {
+      "article": "das",
+      "word": "Kinderzimmer",
+      "plural": "Kinderzimmer",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "children's room",
+      "example": "Er spielt im Kinderzimmer.",
+      "translation": "He plays in the children's room."
+    },
+    {
+      "article": "das",
+      "word": "Stadt-Ticket",
+      "plural": "Stadt-Tickets",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "city ticket (add-on ticket for local transport)",
+      "example": "Ich kaufe ein Stadt-Ticket.",
+      "translation": "I buy a city ticket."
+    },
+    {
+      "article": "das",
+      "word": "Verkehrsmittel",
+      "plural": "Verkehrsmittel",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "means of transport",
+      "example": "Ich nutze die öffentlichen Verkehrsmittel.",
+      "translation": "I use public transport."
+    },
+    {
+      "article": "die",
+      "word": "Voraussetzung",
+      "plural": "Voraussetzungen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "requirement, precondition",
+      "example": "Ich erfülle die Voraussetzung.",
+      "translation": "I meet the requirement."
+    },
+    {
+      "article": "die",
+      "word": "Entfernung",
+      "plural": "Entfernungen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "distance",
+      "example": "Bei dieser Entfernung nehme ich den Zug.",
+      "translation": "For this distance I take the train."
+    },
+    {
+      "article": "der",
+      "word": "Kilometer",
+      "plural": "Kilometer",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "kilometre",
+      "example": "Wir fahren hundert Kilometer.",
+      "translation": "We drive a hundred kilometres."
+    },
+    {
+      "article": "der",
+      "word": "Aufpreis",
+      "plural": "Aufpreise",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "surcharge, extra charge",
+      "example": "Ich bezahle einen kleinen Aufpreis.",
+      "translation": "I pay a small surcharge."
+    },
+    {
+      "article": "die",
+      "word": "Ankunft",
+      "plural": "Ankünfte",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "arrival",
+      "example": "Nach der Ankunft gehen wir ins Hotel.",
+      "translation": "After the arrival we go to the hotel."
+    },
+    {
+      "article": "der",
+      "word": "Zielort",
+      "plural": "Zielorte",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "destination",
+      "example": "Am Zielort nehme ich ein Taxi.",
+      "translation": "At the destination I take a taxi."
+    },
+    {
+      "article": "die",
+      "word": "Fahrt",
+      "plural": "Fahrten",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "trip, ride, journey",
+      "example": "Ich bezahle die Fahrt mit der Karte.",
+      "translation": "I pay for the ride by card."
+    },
+    {
+      "article": "die",
+      "word": "Straßenbahn",
+      "plural": "Straßenbahnen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "tram",
+      "example": "Ich nehme die Straßenbahn.",
+      "translation": "I take the tram."
+    },
+    {
+      "article": "die",
+      "word": "U-Bahn",
+      "plural": "U-Bahnen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "underground, subway",
+      "example": "Ich nehme die U-Bahn zur Arbeit.",
+      "translation": "I take the underground to work."
+    },
+    {
+      "article": "die",
+      "word": "S-Bahn",
+      "plural": "S-Bahnen",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "suburban train",
+      "example": "Ich nehme die S-Bahn zum Flughafen.",
+      "translation": "I take the suburban train to the airport."
+    },
+    {
+      "article": "der",
+      "word": "Fahrschein",
+      "plural": "Fahrscheine",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "ticket (for a ride)",
+      "example": "Ich kaufe einen Fahrschein am Automaten.",
+      "translation": "I buy a ticket at the machine."
+    },
+    {
+      "article": "der",
+      "word": "Euro",
+      "plural": "Euro",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "euro",
+      "example": "Das Ticket kostet zwei Euro.",
+      "translation": "The ticket costs two euros."
+    },
+    {
+      "article": "der",
+      "word": "Skikurs",
+      "plural": "Skikurse",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "ski course",
+      "example": "Ich buche einen Skikurs für die Kinder.",
+      "translation": "I book a ski course for the children."
+    },
+    {
+      "article": "das",
+      "word": "Alter",
+      "plural": null,
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "age",
+      "example": "Im Alter von vier Jahren lernt sie Ski fahren.",
+      "translation": "At the age of four she learns to ski."
+    },
+    {
+      "article": "das",
+      "word": "Babydorf",
+      "plural": "Babydörfer",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "baby village (family resort for babies and toddlers)",
+      "example": "Wir machen Urlaub im Babydorf.",
+      "translation": "We are on holiday in the baby village."
+    },
+    {
+      "article": "das",
+      "word": "Camp",
+      "plural": "Camps",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "camp",
+      "example": "Die Kinder lernen im Camp Ski fahren.",
+      "translation": "The children learn to ski at the camp."
+    },
+    {
+      "article": "das",
+      "word": "Kleinkind",
+      "plural": "Kleinkinder",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "toddler, small child",
+      "example": "Sie unterrichtet Kleinkinder.",
+      "translation": "She teaches toddlers."
+    },
+    {
+      "article": "die",
+      "word": "Anleitung",
+      "plural": "Anleitungen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "instruction, guidance",
+      "example": "Unter fachkundiger Anleitung lernen sie schnell.",
+      "translation": "Under expert guidance they learn quickly."
+    },
+    {
+      "article": "der",
+      "word": "Hügel",
+      "plural": "Hügel",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "hill",
+      "example": "Die Kinder üben auf einem flachen Hügel.",
+      "translation": "The children practise on a flat hill."
+    },
+    {
+      "article": "der",
+      "word": "Fahrversuch",
+      "plural": "Fahrversuche",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "first attempt at skiing/driving",
+      "example": "Die Kinder machen erste Fahrversuche.",
+      "translation": "The children make their first attempts at skiing."
+    },
+    {
+      "article": "das",
+      "word": "Brett",
+      "plural": "Bretter",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "board; (colloquial) ski",
+      "example": "Das Kind steht zum ersten Mal auf dem Brett.",
+      "translation": "The child stands on the board for the first time."
+    },
+    {
+      "article": "der",
+      "word": "Babybus",
+      "plural": "Babybusse",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "baby bus (shuttle for families)",
+      "example": "Wir fahren mit dem Babybus ins Skigebiet.",
+      "translation": "We take the baby bus to the ski area."
+    },
+    {
+      "article": "das",
+      "word": "Skigebiet",
+      "plural": "Skigebiete",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "ski area",
+      "example": "Wir fahren ins Skigebiet.",
+      "translation": "We drive to the ski area."
+    },
+    {
+      "article": "das",
+      "word": "Kinderhotel",
+      "plural": "Kinderhotels",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "children's hotel (family hotel)",
+      "example": "Wir buchen ein Kinderhotel am See.",
+      "translation": "We book a children's hotel by the lake."
+    },
+    {
+      "article": "der",
+      "word": "See",
+      "plural": "Seen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "lake",
+      "example": "Das Hotel liegt am See.",
+      "translation": "The hotel is at the lake."
+    },
+    {
+      "article": "die",
+      "word": "Windel",
+      "plural": "Windeln",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "nappy, diaper",
+      "example": "Das Baby braucht eine neue Windel.",
+      "translation": "The baby needs a new nappy."
+    },
+    {
+      "article": "der",
+      "word": "Knirps",
+      "plural": "Knirpse",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "little kid, tot",
+      "example": "Ich kenne einen kleinen Knirps.",
+      "translation": "I know a little kid."
+    },
+    {
+      "article": "die",
+      "word": "Windelschule",
+      "plural": "Windelschulen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "nappy school (nickname for a toddler ski school)",
+      "example": "Die Kleinen lernen in der Windelschule Skifahren.",
+      "translation": "The little ones learn skiing in the nappy school."
+    },
+    {
+      "article": "die",
+      "word": "Auskunft",
+      "plural": "Auskünfte",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "information",
+      "example": "Ich brauche eine Auskunft.",
+      "translation": "I need some information."
+    },
+    {
+      "article": "der",
+      "word": "Tourismusverband",
+      "plural": "Tourismusverbände",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "tourist board",
+      "example": "Ich rufe beim Tourismusverband an.",
+      "translation": "I call the tourist board."
+    },
+    {
+      "article": "das",
+      "word": "Ticket",
+      "plural": "Tickets",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "ticket",
+      "example": "Ich kaufe zwei Tickets.",
+      "translation": "I buy two tickets."
+    },
+    {
+      "article": "der",
+      "word": "Fahrpreis",
+      "plural": "Fahrpreise",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "fare",
+      "example": "Ich bezahle den halben Fahrpreis.",
+      "translation": "I pay half the fare."
+    },
+    {
+      "article": "die",
+      "word": "Discotour",
+      "plural": "Discotouren",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "club night out (disco tour)",
+      "example": "Wir machen heute Abend eine Discotour.",
+      "translation": "We're going on a club night out tonight."
+    },
+    {
+      "article": "die",
+      "word": "Geschäftsstelle",
+      "plural": "Geschäftsstellen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "branch office",
+      "example": "Das Ticket gibt es in der Geschäftsstelle.",
+      "translation": "You can get the ticket at the branch office."
+    },
+    {
+      "article": "die",
+      "word": "Krankenkasse",
+      "plural": "Krankenkassen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "health insurance company",
+      "example": "Ich bin bei der Krankenkasse versichert.",
+      "translation": "I am insured with the health insurance company."
+    },
+    {
+      "article": "die",
+      "word": "Tankstelle",
+      "plural": "Tankstellen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "petrol station",
+      "example": "Ich kaufe das Ticket an der Tankstelle.",
+      "translation": "I buy the ticket at the petrol station."
+    },
+    {
+      "article": "der",
+      "word": "Feiertag",
+      "plural": "Feiertage",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "public holiday",
+      "example": "An Feiertagen sind die Geschäfte geschlossen.",
+      "translation": "On public holidays the shops are closed."
+    },
+    {
+      "article": "der",
+      "word": "Taxifahrer",
+      "plural": "Taxifahrer",
+      "pluralOnly": false,
+      "case": "Akk",
+      "meaning": "taxi driver",
+      "example": "Ich bezahle den Taxifahrer.",
+      "translation": "I pay the taxi driver."
+    },
+    {
+      "article": "die",
+      "word": "Zentrale",
+      "plural": "Zentralen",
+      "pluralOnly": false,
+      "case": "Dat",
+      "meaning": "head office, headquarters",
+      "example": "Der Fahrer ruft bei der Zentrale an.",
+      "translation": "The driver calls the head office."
     }
   ],
   "verbs": [
@@ -7803,6 +9043,781 @@
       ],
       "example": "Mit LED-Lampen kann man Strom einsparen.",
       "translation": "With LED lamps you can save electricity."
+    },
+    {
+      "infinitive": "wachsen",
+      "meaning": "to grow",
+      "present": {
+        "ich": "wachse",
+        "er": "wächst"
+      },
+      "auxiliary": "sein",
+      "participle": "gewachsen",
+      "preterite": "wuchs",
+      "takes": [],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Hier wächst viel Obst.",
+      "translation": "A lot of fruit grows here."
+    },
+    {
+      "infinitive": "auswandern",
+      "meaning": "to emigrate",
+      "present": {
+        "ich": "wandere aus",
+        "er": "wandert aus"
+      },
+      "auxiliary": "sein",
+      "participle": "ausgewandert",
+      "preterite": "wanderte aus",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": [
+            "nach"
+          ]
+        }
+      ],
+      "tags": [
+        "separable"
+      ],
+      "example": "Er ist nach Kanada ausgewandert.",
+      "translation": "He emigrated to Canada."
+    },
+    {
+      "infinitive": "mitlaufen",
+      "meaning": "to run along, take part in a run",
+      "present": {
+        "ich": "laufe mit",
+        "er": "läuft mit"
+      },
+      "auxiliary": "sein",
+      "participle": "mitgelaufen",
+      "preterite": "lief mit",
+      "takes": [],
+      "tags": [
+        "separable",
+        "irregular"
+      ],
+      "example": "Ich laufe beim Marathon mit.",
+      "translation": "I'm running in the marathon."
+    },
+    {
+      "infinitive": "mitspielen",
+      "meaning": "to play along, join in",
+      "present": {
+        "ich": "spiele mit",
+        "er": "spielt mit"
+      },
+      "auxiliary": "haben",
+      "participle": "mitgespielt",
+      "preterite": "spielte mit",
+      "takes": [],
+      "tags": [
+        "separable"
+      ],
+      "example": "Er spielt in unserem Team mit.",
+      "translation": "He plays in our team."
+    },
+    {
+      "infinitive": "ziehen",
+      "meaning": "to move (to a place); to pull",
+      "present": {
+        "ich": "ziehe",
+        "er": "zieht"
+      },
+      "auxiliary": "sein",
+      "participle": "gezogen",
+      "preterite": "zog",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": [
+            "nach"
+          ]
+        }
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Er ist nach Berlin gezogen.",
+      "translation": "He moved to Berlin."
+    },
+    {
+      "infinitive": "sich kümmern",
+      "meaning": "to take care of",
+      "present": {
+        "ich": "kümmere mich",
+        "er": "kümmert sich"
+      },
+      "auxiliary": "haben",
+      "participle": "gekümmert",
+      "preterite": "kümmerte sich",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": [
+            "um"
+          ]
+        }
+      ],
+      "tags": [
+        "reflexive"
+      ],
+      "example": "Ich kümmere mich um meinen Großvater.",
+      "translation": "I take care of my grandfather."
+    },
+    {
+      "infinitive": "benötigen",
+      "meaning": "to need",
+      "present": {
+        "ich": "benötige",
+        "er": "benötigt"
+      },
+      "auxiliary": "haben",
+      "participle": "benötigt",
+      "preterite": "benötigte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er benötigt Pflege.",
+      "translation": "He needs care."
+    },
+    {
+      "infinitive": "untersuchen",
+      "meaning": "to examine",
+      "present": {
+        "ich": "untersuche",
+        "er": "untersucht"
+      },
+      "auxiliary": "haben",
+      "participle": "untersucht",
+      "preterite": "untersuchte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Der Arzt untersucht den Patienten.",
+      "translation": "The doctor examines the patient."
+    },
+    {
+      "infinitive": "reparieren",
+      "meaning": "to repair",
+      "present": {
+        "ich": "repariere",
+        "er": "repariert"
+      },
+      "auxiliary": "haben",
+      "participle": "repariert",
+      "preterite": "reparierte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er repariert das Auto.",
+      "translation": "He repairs the car."
+    },
+    {
+      "infinitive": "packen",
+      "meaning": "to pack",
+      "present": {
+        "ich": "packe",
+        "er": "packt"
+      },
+      "auxiliary": "haben",
+      "participle": "gepackt",
+      "preterite": "packte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich packe die Koffer ins Auto.",
+      "translation": "I pack the suitcases into the car."
+    },
+    {
+      "infinitive": "ausstellen",
+      "meaning": "to switch off; to exhibit; to issue",
+      "present": {
+        "ich": "stelle aus",
+        "er": "stellt aus"
+      },
+      "auxiliary": "haben",
+      "participle": "ausgestellt",
+      "preterite": "stellte aus",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "separable"
+      ],
+      "example": "Ich stelle die Geräte aus.",
+      "translation": "I switch off the devices."
+    },
+    {
+      "infinitive": "schließen",
+      "meaning": "to close",
+      "present": {
+        "ich": "schließe",
+        "er": "schließt"
+      },
+      "auxiliary": "haben",
+      "participle": "geschlossen",
+      "preterite": "schloss",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Ich schließe die Fenster.",
+      "translation": "I close the windows."
+    },
+    {
+      "infinitive": "anziehen",
+      "meaning": "to put on (clothes)",
+      "present": {
+        "ich": "ziehe an",
+        "er": "zieht an"
+      },
+      "auxiliary": "haben",
+      "participle": "angezogen",
+      "preterite": "zog an",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "separable",
+        "irregular"
+      ],
+      "example": "Ich ziehe eine Jacke an.",
+      "translation": "I put on a jacket."
+    },
+    {
+      "infinitive": "tanzen",
+      "meaning": "to dance",
+      "present": {
+        "ich": "tanze",
+        "er": "tanzt"
+      },
+      "auxiliary": "haben",
+      "participle": "getanzt",
+      "preterite": "tanzte",
+      "takes": [],
+      "tags": [],
+      "example": "Sie tanzt gern.",
+      "translation": "She likes dancing."
+    },
+    {
+      "infinitive": "shoppen",
+      "meaning": "to shop",
+      "present": {
+        "ich": "shoppe",
+        "er": "shoppt"
+      },
+      "auxiliary": "haben",
+      "participle": "geshoppt",
+      "preterite": "shoppte",
+      "takes": [],
+      "tags": [],
+      "example": "Wir gehen am Samstag shoppen.",
+      "translation": "We're going shopping on Saturday."
+    },
+    {
+      "infinitive": "regnen",
+      "meaning": "to rain",
+      "present": {
+        "ich": "–",
+        "er": "regnet"
+      },
+      "auxiliary": "haben",
+      "participle": "geregnet",
+      "preterite": "regnete",
+      "takes": [],
+      "tags": [],
+      "example": "Es regnet seit vier Monaten.",
+      "translation": "It has been raining for four months."
+    },
+    {
+      "infinitive": "sich fragen",
+      "meaning": "to wonder, ask oneself",
+      "present": {
+        "ich": "frage mich",
+        "er": "fragt sich"
+      },
+      "auxiliary": "haben",
+      "participle": "gefragt",
+      "preterite": "fragte sich",
+      "takes": [],
+      "tags": [
+        "reflexive"
+      ],
+      "example": "Ich frage mich, ob er kommt.",
+      "translation": "I wonder whether he is coming."
+    },
+    {
+      "infinitive": "annehmen",
+      "meaning": "to accept",
+      "present": {
+        "ich": "nehme an",
+        "er": "nimmt an"
+      },
+      "auxiliary": "haben",
+      "participle": "angenommen",
+      "preterite": "nahm an",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "separable",
+        "irregular"
+      ],
+      "example": "Ich nehme das Angebot an.",
+      "translation": "I accept the offer."
+    },
+    {
+      "infinitive": "wiederholen",
+      "meaning": "to repeat",
+      "present": {
+        "ich": "wiederhole",
+        "er": "wiederholt"
+      },
+      "auxiliary": "haben",
+      "participle": "wiederholt",
+      "preterite": "wiederholte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich wiederhole die neuen Wörter.",
+      "translation": "I repeat the new words."
+    },
+    {
+      "infinitive": "betrachten",
+      "meaning": "to look at, view; to consider",
+      "present": {
+        "ich": "betrachte",
+        "er": "betrachtet"
+      },
+      "auxiliary": "haben",
+      "participle": "betrachtet",
+      "preterite": "betrachtete",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er betrachtet die Bilder.",
+      "translation": "He looks at the pictures."
+    },
+    {
+      "infinitive": "gelingen",
+      "meaning": "to succeed, turn out well",
+      "present": {
+        "ich": "–",
+        "er": "gelingt"
+      },
+      "auxiliary": "sein",
+      "participle": "gelungen",
+      "preterite": "gelang",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Das Foto ist ihr gut gelungen.",
+      "translation": "The photo turned out well for her."
+    },
+    {
+      "infinitive": "sich verkleiden",
+      "meaning": "to dress up (as)",
+      "present": {
+        "ich": "verkleide mich",
+        "er": "verkleidet sich"
+      },
+      "auxiliary": "haben",
+      "participle": "verkleidet",
+      "preterite": "verkleidete sich",
+      "takes": [],
+      "tags": [
+        "reflexive"
+      ],
+      "example": "Die Kinder verkleiden sich als Tiere.",
+      "translation": "The children dress up as animals."
+    },
+    {
+      "infinitive": "anreichern",
+      "meaning": "to enrich",
+      "present": {
+        "ich": "reichere an",
+        "er": "reichert an"
+      },
+      "auxiliary": "haben",
+      "participle": "angereichert",
+      "preterite": "reicherte an",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": [
+            "mit"
+          ]
+        }
+      ],
+      "tags": [
+        "separable"
+      ],
+      "example": "Er reichert das Buch mit Fotos an.",
+      "translation": "He enriches the book with photos."
+    },
+    {
+      "infinitive": "verfassen",
+      "meaning": "to write, compose",
+      "present": {
+        "ich": "verfasse",
+        "er": "verfasst"
+      },
+      "auxiliary": "haben",
+      "participle": "verfasst",
+      "preterite": "verfasste",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er verfasst einen Text.",
+      "translation": "He writes a text."
+    },
+    {
+      "infinitive": "zählen",
+      "meaning": "to count; to be (years) old (formal)",
+      "present": {
+        "ich": "zähle",
+        "er": "zählt"
+      },
+      "auxiliary": "haben",
+      "participle": "gezählt",
+      "preterite": "zählte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich zähle die Jahre.",
+      "translation": "I count the years."
+    },
+    {
+      "infinitive": "tippen",
+      "meaning": "to type",
+      "present": {
+        "ich": "tippe",
+        "er": "tippt"
+      },
+      "auxiliary": "haben",
+      "participle": "getippt",
+      "preterite": "tippte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich tippe den Text in den Computer.",
+      "translation": "I type the text into the computer."
+    },
+    {
+      "infinitive": "dichten",
+      "meaning": "to write poetry",
+      "present": {
+        "ich": "dichte",
+        "er": "dichtet"
+      },
+      "auxiliary": "haben",
+      "participle": "gedichtet",
+      "preterite": "dichtete",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er dichtet Verse.",
+      "translation": "He writes verses."
+    },
+    {
+      "infinitive": "toben",
+      "meaning": "to romp, rage",
+      "present": {
+        "ich": "tobe",
+        "er": "tobt"
+      },
+      "auxiliary": "haben",
+      "participle": "getobt",
+      "preterite": "tobte",
+      "takes": [],
+      "tags": [],
+      "example": "Die Kinder toben im Kinderzimmer.",
+      "translation": "The children romp around in the children's room."
+    },
+    {
+      "infinitive": "erleben",
+      "meaning": "to experience",
+      "present": {
+        "ich": "erlebe",
+        "er": "erlebt"
+      },
+      "auxiliary": "haben",
+      "participle": "erlebt",
+      "preterite": "erlebte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Er erlebt viel auf Reisen.",
+      "translation": "He experiences a lot when travelling."
+    },
+    {
+      "infinitive": "nutzen",
+      "meaning": "to use",
+      "present": {
+        "ich": "nutze",
+        "er": "nutzt"
+      },
+      "auxiliary": "haben",
+      "participle": "genutzt",
+      "preterite": "nutzte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich nutze die öffentlichen Verkehrsmittel.",
+      "translation": "I use public transport."
+    },
+    {
+      "infinitive": "ermöglichen",
+      "meaning": "to make possible, enable",
+      "present": {
+        "ich": "ermögliche",
+        "er": "ermöglicht"
+      },
+      "auxiliary": "haben",
+      "participle": "ermöglicht",
+      "preterite": "ermöglichte",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": []
+        },
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Das Ticket ermöglicht Ihnen freie Fahrt.",
+      "translation": "The ticket gives you free travel."
+    },
+    {
+      "infinitive": "gelten",
+      "meaning": "to be valid, apply",
+      "present": {
+        "ich": "gelte",
+        "er": "gilt"
+      },
+      "auxiliary": "haben",
+      "participle": "gegolten",
+      "preterite": "galt",
+      "takes": [],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Das Ticket gilt zwei Tage.",
+      "translation": "The ticket is valid for two days."
+    },
+    {
+      "infinitive": "bestimmen",
+      "meaning": "to decide, determine",
+      "present": {
+        "ich": "bestimme",
+        "er": "bestimmt"
+      },
+      "auxiliary": "haben",
+      "participle": "bestimmt",
+      "preterite": "bestimmte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Sie bestimmen den Tag selbst.",
+      "translation": "You decide the day yourself."
+    },
+    {
+      "infinitive": "anreisen",
+      "meaning": "to arrive, travel (to a place)",
+      "present": {
+        "ich": "reise an",
+        "er": "reist an"
+      },
+      "auxiliary": "sein",
+      "participle": "angereist",
+      "preterite": "reiste an",
+      "takes": [],
+      "tags": [
+        "separable"
+      ],
+      "example": "Ich reise mit dem Zug an.",
+      "translation": "I arrive by train."
+    },
+    {
+      "infinitive": "unterrichten",
+      "meaning": "to teach",
+      "present": {
+        "ich": "unterrichte",
+        "er": "unterrichtet"
+      },
+      "auxiliary": "haben",
+      "participle": "unterrichtet",
+      "preterite": "unterrichtete",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Sie unterrichtet Kleinkinder.",
+      "translation": "She teaches toddlers."
+    },
+    {
+      "infinitive": "Ski fahren",
+      "meaning": "to ski",
+      "present": {
+        "ich": "fahre Ski",
+        "er": "fährt Ski"
+      },
+      "auxiliary": "sein",
+      "participle": "Ski gefahren",
+      "preterite": "fuhr Ski",
+      "takes": [],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Ich fahre gern Ski.",
+      "translation": "I like skiing."
+    },
+    {
+      "infinitive": "erhalten",
+      "meaning": "to receive, get",
+      "present": {
+        "ich": "erhalte",
+        "er": "erhält"
+      },
+      "auxiliary": "haben",
+      "participle": "erhalten",
+      "preterite": "erhielt",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "example": "Er erhält sein Geld zurück.",
+      "translation": "He gets his money back."
+    },
+    {
+      "infinitive": "erstatten",
+      "meaning": "to refund, reimburse",
+      "present": {
+        "ich": "erstatte",
+        "er": "erstattet"
+      },
+      "auxiliary": "haben",
+      "participle": "erstattet",
+      "preterite": "erstattete",
+      "takes": [
+        {
+          "case": "Dat",
+          "prepositions": []
+        },
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Die Firma erstattet mir die Kosten.",
+      "translation": "The company reimburses me for the costs."
+    },
+    {
+      "infinitive": "benutzen",
+      "meaning": "to use",
+      "present": {
+        "ich": "benutze",
+        "er": "benutzt"
+      },
+      "auxiliary": "haben",
+      "participle": "benutzt",
+      "preterite": "benutzte",
+      "takes": [
+        {
+          "case": "Akk",
+          "prepositions": []
+        }
+      ],
+      "tags": [],
+      "example": "Ich benutze das Ticket am Wochenende.",
+      "translation": "I use the ticket at the weekend."
     }
   ],
   "modals": [
