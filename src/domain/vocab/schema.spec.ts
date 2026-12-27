@@ -12,8 +12,8 @@ import {
 describe('seed data', () => {
   it('is valid and has every section', async () => {
     const data = await loadVocab()
-    expect(data.nouns).toHaveLength(347)
-    expect(data.verbs).toHaveLength(212)
+    expect(data.nouns).toHaveLength(471)
+    expect(data.verbs).toHaveLength(251)
     expect(data.modals).toHaveLength(7)
     expect(data.words).toHaveLength(65)
     expect(data.expressions).toHaveLength(98)
