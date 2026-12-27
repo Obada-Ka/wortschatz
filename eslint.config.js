@@ -7,7 +7,7 @@ import globals from 'globals'
 
 // Every feature module lives in src/features/<name>. Add new features here and the
 // "features never import each other" zones below are generated automatically.
-const FEATURES = ['vocab', 'import', 'auth', 'study']
+const FEATURES = ['vocab', 'backup', 'import', 'auth', 'study']
 
 const featureIsolationZones = FEATURES.map((feature) => ({
   target: `./src/features/${feature}`,
