@@ -44,7 +44,10 @@ function button(wrapper: VueWrapper, label: string): DOMWrapper<HTMLButtonElemen
   return found
 }
 
-const field = (wrapper: VueWrapper, key: string): DOMWrapper<HTMLInputElement> =>
+// `get` returns a wrapper without `exists`, because it throws when nothing matches.
+type InputWrapper = Omit<DOMWrapper<HTMLInputElement>, 'exists'>
+
+const field = (wrapper: VueWrapper, key: string): InputWrapper =>
   wrapper.get<HTMLInputElement>(`input[id$="-${key}"]`)
 
 type SaveMock = Mock<(entry: UserEntry, id?: string) => Promise<void>>
